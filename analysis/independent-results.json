@@ -1,0 +1,1579 @@
+{
+  "input": "raw/events.ndjson",
+  "input_sha256": "c6bf12b191b1d8009b6fcff3a99e66ec9e0b6a10110201a7f1a15a26b2897a40",
+  "method": "Separate Python implementation: raw/events.ndjson parsing, draft-05 secp256k1 VRF, hashlib BLAKE2b, exact rational table/payout arithmetic and wallet ledger. Upstream positive vector and wrong-message negative control passed. Independent of the Node checker and its dependencies.",
+  "requests": 1686,
+  "balls": 1740,
+  "vrf_proofs_passed": 1686,
+  "paths_passed": 1740,
+  "multipliers_passed": 1740,
+  "request_stakes_matched": 1740,
+  "float_floor_payouts_matched": 1740,
+  "observed_wallet_updates_matched": 1679,
+  "requests_without_individual_update": [
+    68,
+    69,
+    523,
+    524,
+    975,
+    976,
+    1382
+  ],
+  "main_board_allocation_met": 30,
+  "slots_observed": 246,
+  "total_slots": 396,
+  "staked": "387/2",
+  "paid": "15819/100",
+  "opening_balance_inferred": "4009/50",
+  "closing_balance": "4487/100",
+  "whole_cent_underpayments": 95,
+  "whole_cent_underpayment_total": "19/20",
+  "fractional_cent_truncations": 30,
+  "fractional_cent_truncation_total": "3/20",
+  "below_exact_decimal_floor_cases": 95,
+  "second_precision_timestamps_before_exact_send": 1376,
+  "seed_period_counts": {
+    "": 1350,
+    "pfrbplinko27nov2026b": 336
+  },
+  "table_calculations": [
+    {
+      "board": "8-1",
+      "rtp_fraction": "1267/1280",
+      "rtp_percent": 98.984375,
+      "at_0_10_fraction": "1267/1280",
+      "at_0_10_percent": 98.984375
+    },
+    {
+      "board": "8-2",
+      "rtp_fraction": "627/640",
+      "rtp_percent": 97.96875,
+      "at_0_10_fraction": "623/640",
+      "at_0_10_percent": 97.34375
+    },
+    {
+      "board": "8-3",
+      "rtp_fraction": "1241/1280",
+      "rtp_percent": 96.953125,
+      "at_0_10_fraction": "1241/1280",
+      "at_0_10_percent": 96.953125
+    },
+    {
+      "board": "9-1",
+      "rtp_fraction": "507/512",
+      "rtp_percent": 99.0234375,
+      "at_0_10_fraction": "507/512",
+      "at_0_10_percent": 99.0234375
+    },
+    {
+      "board": "9-2",
+      "rtp_fraction": "2507/2560",
+      "rtp_percent": 97.9296875,
+      "at_0_10_fraction": "2507/2560",
+      "at_0_10_percent": 97.9296875
+    },
+    {
+      "board": "9-3",
+      "rtp_fraction": "2481/2560",
+      "rtp_percent": 96.9140625,
+      "at_0_10_fraction": "2481/2560",
+      "at_0_10_percent": 96.9140625
+    },
+    {
+      "board": "10-1",
+      "rtp_fraction": "1267/1280",
+      "rtp_percent": 98.984375,
+      "at_0_10_fraction": "2529/2560",
+      "at_0_10_percent": 98.7890625
+    },
+    {
+      "board": "10-2",
+      "rtp_fraction": "5017/5120",
+      "rtp_percent": 97.98828125,
+      "at_0_10_fraction": "5017/5120",
+      "at_0_10_percent": 97.98828125
+    },
+    {
+      "board": "10-3",
+      "rtp_fraction": "4971/5120",
+      "rtp_percent": 97.08984375,
+      "at_0_10_fraction": "4851/5120",
+      "at_0_10_percent": 94.74609375
+    },
+    {
+      "board": "11-1",
+      "rtp_fraction": "10137/10240",
+      "rtp_percent": 98.994140625,
+      "at_0_10_fraction": "1935/2048",
+      "at_0_10_percent": 94.482421875
+    },
+    {
+      "board": "11-2",
+      "rtp_fraction": "10039/10240",
+      "rtp_percent": 98.037109375,
+      "at_0_10_fraction": "10039/10240",
+      "at_0_10_percent": 98.037109375
+    },
+    {
+      "board": "11-3",
+      "rtp_fraction": "4961/5120",
+      "rtp_percent": 96.89453125,
+      "at_0_10_fraction": "4961/5120",
+      "at_0_10_percent": 96.89453125
+    },
+    {
+      "board": "12-1",
+      "rtp_fraction": "20263/20480",
+      "rtp_percent": 98.9404296875,
+      "at_0_10_fraction": "20263/20480",
+      "at_0_10_percent": 98.9404296875
+    },
+    {
+      "board": "12-2",
+      "rtp_fraction": "4013/4096",
+      "rtp_percent": 97.9736328125,
+      "at_0_10_fraction": "1935/2048",
+      "at_0_10_percent": 94.482421875
+    },
+    {
+      "board": "12-3",
+      "rtp_fraction": "4969/5120",
+      "rtp_percent": 97.05078125,
+      "at_0_10_fraction": "4969/5120",
+      "at_0_10_percent": 97.05078125
+    },
+    {
+      "board": "13-1",
+      "rtp_fraction": "20271/20480",
+      "rtp_percent": 98.9794921875,
+      "at_0_10_fraction": "40529/40960",
+      "at_0_10_percent": 98.94775390625
+    },
+    {
+      "board": "13-2",
+      "rtp_fraction": "20077/20480",
+      "rtp_percent": 98.0322265625,
+      "at_0_10_fraction": "39439/40960",
+      "at_0_10_percent": 96.28662109375
+    },
+    {
+      "board": "13-3",
+      "rtp_fraction": "39733/40960",
+      "rtp_percent": 97.00439453125,
+      "at_0_10_fraction": "39733/40960",
+      "at_0_10_percent": 97.00439453125
+    },
+    {
+      "board": "14-1",
+      "rtp_fraction": "81069/81920",
+      "rtp_percent": 98.961181640625,
+      "at_0_10_fraction": "4771/5120",
+      "at_0_10_percent": 93.18359375
+    },
+    {
+      "board": "14-2",
+      "rtp_fraction": "40151/40960",
+      "rtp_percent": 98.02490234375,
+      "at_0_10_fraction": "40151/40960",
+      "at_0_10_percent": 98.02490234375
+    },
+    {
+      "board": "14-3",
+      "rtp_fraction": "39753/40960",
+      "rtp_percent": 97.05322265625,
+      "at_0_10_fraction": "39753/40960",
+      "at_0_10_percent": 97.05322265625
+    },
+    {
+      "board": "15-1",
+      "rtp_fraction": "40531/40960",
+      "rtp_percent": 98.95263671875,
+      "at_0_10_fraction": "40531/40960",
+      "at_0_10_percent": 98.95263671875
+    },
+    {
+      "board": "15-2",
+      "rtp_fraction": "16055/16384",
+      "rtp_percent": 97.991943359375,
+      "at_0_10_fraction": "16055/16384",
+      "at_0_10_percent": 97.991943359375
+    },
+    {
+      "board": "15-3",
+      "rtp_fraction": "79463/81920",
+      "rtp_percent": 97.000732421875,
+      "at_0_10_fraction": "79463/81920",
+      "at_0_10_percent": 97.000732421875
+    },
+    {
+      "board": "16-1",
+      "rtp_fraction": "16213/16384",
+      "rtp_percent": 98.956298828125,
+      "at_0_10_fraction": "79033/81920",
+      "at_0_10_percent": 96.475830078125
+    },
+    {
+      "board": "16-2",
+      "rtp_fraction": "321157/327680",
+      "rtp_percent": 98.00933837890625,
+      "at_0_10_fraction": "321157/327680",
+      "at_0_10_percent": 98.00933837890625
+    },
+    {
+      "board": "16-3",
+      "rtp_fraction": "317771/327680",
+      "rtp_percent": 96.97601318359375,
+      "at_0_10_fraction": "317771/327680",
+      "at_0_10_percent": 96.97601318359375
+    },
+    {
+      "board": "Degen",
+      "rtp_fraction": "19/20",
+      "rtp_percent": 95.0,
+      "at_0_10_fraction": "19/20",
+      "at_0_10_percent": 95.0
+    },
+    {
+      "board": "Extra Degen",
+      "rtp_fraction": "38901/40960",
+      "rtp_percent": 94.97314453125,
+      "at_0_10_fraction": "38901/40960",
+      "at_0_10_percent": 94.97314453125
+    },
+    {
+      "board": "Total Degen",
+      "rtp_fraction": "307983/327680",
+      "rtp_percent": 93.98895263671875,
+      "at_0_10_fraction": "307983/327680",
+      "at_0_10_percent": 93.98895263671875
+    }
+  ],
+  "underpayment_cases": [
+    {
+      "request": 149,
+      "ball": 0,
+      "board": "10-1",
+      "stake": "0.1",
+      "multiplier": "2.9",
+      "exact": "29/100",
+      "paid": "7/25",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 151,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 154,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 161,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 164,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 167,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 170,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 173,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 176,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 178,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 179,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 180,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 182,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 185,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 190,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 191,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 192,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 195,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 196,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 198,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 200,
+      "ball": 0,
+      "board": "11-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 304,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 305,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 306,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 307,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 308,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 310,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 312,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 314,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 318,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 320,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 321,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 322,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 329,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 333,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 334,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 335,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 336,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 338,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 340,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 341,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 342,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 344,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 350,
+      "ball": 0,
+      "board": "14-1",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 410,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 412,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 415,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 421,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 422,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 426,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 428,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 429,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 434,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 441,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 444,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 446,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 449,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 454,
+      "ball": 0,
+      "board": "8-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 458,
+      "ball": 0,
+      "board": "8-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 466,
+      "ball": 0,
+      "board": "8-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 656,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 657,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 660,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 663,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 667,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 677,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 680,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 681,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 692,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 696,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 700,
+      "ball": 0,
+      "board": "12-2",
+      "stake": "0.1",
+      "multiplier": "2.8",
+      "exact": "7/25",
+      "paid": "27/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 701,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 704,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 708,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 715,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 724,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 725,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 728,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 739,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 744,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 749,
+      "ball": 0,
+      "board": "13-2",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1002,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1025,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1026,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1031,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1037,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1039,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1043,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1045,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1046,
+      "ball": 0,
+      "board": "10-3",
+      "stake": "0.1",
+      "multiplier": "0.7",
+      "exact": "7/100",
+      "paid": "3/50",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1653,
+      "ball": 0,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1653,
+      "ball": 1,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1653,
+      "ball": 2,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1653,
+      "ball": 7,
+      "board": "16-1",
+      "stake": "0.1",
+      "multiplier": "1.4",
+      "exact": "7/50",
+      "paid": "13/100",
+      "shortfall": "1/100"
+    },
+    {
+      "request": 1655,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1656,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1657,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1658,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1659,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.7",
+      "exact": "51/200",
+      "paid": "1/4",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1660,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1661,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1662,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1663,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1664,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 1,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 2,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 3,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 4,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.7",
+      "exact": "51/200",
+      "paid": "1/4",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 5,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.7",
+      "exact": "51/200",
+      "paid": "1/4",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 6,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 7,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 8,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1665,
+      "ball": 9,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 0,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 1,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.7",
+      "exact": "51/200",
+      "paid": "1/4",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 2,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 3,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.7",
+      "exact": "51/200",
+      "paid": "1/4",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 4,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 5,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 6,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "0.5",
+      "exact": "3/40",
+      "paid": "7/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 7,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.7",
+      "exact": "51/200",
+      "paid": "1/4",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 8,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1666,
+      "ball": 9,
+      "board": "9-1",
+      "stake": "0.15",
+      "multiplier": "1.3",
+      "exact": "39/200",
+      "paid": "19/100",
+      "shortfall": "1/200"
+    },
+    {
+      "request": 1681,
+      "ball": 0,
+      "board": "16-2",
+      "stake": "1",
+      "multiplier": "2.3",
+      "exact": "23/10",
+      "paid": "229/100",
+      "shortfall": "1/100"
+    }
+  ],
+  "limits": [
+    "Currency display and account context come from the account screenshots (evidence/account/context.json), not from these event records.",
+    "Capture records are browser-side exports of the session.",
+    "Rollbit's VRF output is fixed by its public key, the account id, the nonce and the client seed; nonces 1 to 1,686 have no gaps.",
+    "The rounding findings are measured on this November 2026 session."
+  ],
+  "published_verifier_formula": {
+    "single_ball_requests": 1680,
+    "single_ball_requests_equal": 1680,
+    "multi_ball_requests": [
+      {
+        "request": 1651,
+        "board": "8-3",
+        "stake": "0.1",
+        "balls": 10,
+        "published_formula_total": "2.33",
+        "paid": "2.33",
+        "paid_less_than_formula": false
+      },
+      {
+        "request": 1652,
+        "board": "8-3",
+        "stake": "0.1",
+        "balls": 10,
+        "published_formula_total": "1.11",
+        "paid": "1.11",
+        "paid_less_than_formula": false
+      },
+      {
+        "request": 1653,
+        "board": "16-1",
+        "stake": "0.1",
+        "balls": 10,
+        "published_formula_total": "1.14",
+        "paid": "1.11",
+        "paid_less_than_formula": true
+      },
+      {
+        "request": 1654,
+        "board": "Total Degen",
+        "stake": "0.1",
+        "balls": 10,
+        "published_formula_total": "0.27",
+        "paid": "0.27",
+        "paid_less_than_formula": false
+      },
+      {
+        "request": 1665,
+        "board": "9-1",
+        "stake": "0.15",
+        "balls": 10,
+        "published_formula_total": "1.47",
+        "paid": "1.42",
+        "paid_less_than_formula": true
+      },
+      {
+        "request": 1666,
+        "board": "9-1",
+        "stake": "0.15",
+        "balls": 10,
+        "published_formula_total": "1.65",
+        "paid": "1.60",
+        "paid_less_than_formula": true
+      }
+    ],
+    "multi_ball_requests_paid_less": 3
+  },
+  "in_game_verification_exhibit": {
+    "screenshot": "evidence/verifier/in-game-verification-nonce-1687.png",
+    "code": "evidence/verifier/in-game-verification-nonce-1687.txt",
+    "nonce": 1687,
+    "proof_verifies": true,
+    "note": "Rollbit's in-game Randomness Verification panel for a bet placed on the same account after the 27 November session; not one of the 1,740 balls. The panel checks the random value only."
+  },
+  "materially_lower_medium_high_extreme_boards": 21,
+  "strictly_below_99_percent_boards": 29
+}

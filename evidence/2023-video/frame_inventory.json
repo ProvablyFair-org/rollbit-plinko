@@ -1,0 +1,272 @@
+[
+  {
+    "mode": "Low",
+    "rows": 8,
+    "source_frame_index_zero_based": 45,
+    "timestamp_seconds": 1.5,
+    "file": "frames/low_08_frame_045.png",
+    "sha256": "b0f9364c3c79589d9256be1acb7c9691c5194cd65144272f8afaad9486b4c56c",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 9,
+    "source_frame_index_zero_based": 53,
+    "timestamp_seconds": 1.766667,
+    "file": "frames/low_09_frame_053.png",
+    "sha256": "25f0f697c1e9c35743f28007e9dbf1c299bed6e0b19fdca345a1e4c026431030",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 10,
+    "source_frame_index_zero_based": 62,
+    "timestamp_seconds": 2.066667,
+    "file": "frames/low_10_frame_062.png",
+    "sha256": "6932942a6c1fb4e7ede6475921e073f496b232ce4cf43e5502bfc90a27908717",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 11,
+    "source_frame_index_zero_based": 64,
+    "timestamp_seconds": 2.133333,
+    "file": "frames/low_11_frame_064.png",
+    "sha256": "0066c77a04a5a61d9c50f46c765700225bcd5a402d4ce9a23818a8b144992861",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 13,
+    "source_frame_index_zero_based": 66,
+    "timestamp_seconds": 2.2,
+    "file": "frames/low_13_frame_066.png",
+    "sha256": "6fb59d2648720f5f1391ba1fe7160eb79709e8cae308e1bd84c33440e9c1311b",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 14,
+    "source_frame_index_zero_based": 67,
+    "timestamp_seconds": 2.233333,
+    "file": "frames/low_14_frame_067.png",
+    "sha256": "635e831d4b31d155da48cdab2162cc546bb666dac2fde53ad7245de7b9043056",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 16,
+    "source_frame_index_zero_based": 69,
+    "timestamp_seconds": 2.3,
+    "file": "frames/low_16_frame_069.png",
+    "sha256": "7af44957045893b0cc587e10ff91d74bab306ee3d0d5cb18f4c39ab1e1f0a798",
+    "note": ""
+  },
+  {
+    "mode": "Low",
+    "rows": 15,
+    "source_frame_index_zero_based": 94,
+    "timestamp_seconds": 3.133333,
+    "file": "frames/low_15_frame_094.png",
+    "sha256": "002cd404316b4452678401518fcf0dbcc50291ca77e4b8406dd1d27f951ef643",
+    "note": "Cursor partly overlaps the row label. Preserve the full frame and video context."
+  },
+  {
+    "mode": "Low",
+    "rows": 12,
+    "source_frame_index_zero_based": 96,
+    "timestamp_seconds": 3.2,
+    "file": "frames/low_12_frame_096.png",
+    "sha256": "c2990ca3b43c3454d534a4e77d061b1404b1b9e7420fb7c352cb3c5281096d72",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 8,
+    "source_frame_index_zero_based": 165,
+    "timestamp_seconds": 5.5,
+    "file": "frames/medium_08_frame_165.png",
+    "sha256": "9ff97fc37b1e7c6b3facb694dcc4698085ea49270db6607cea31e2ea734c7699",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 9,
+    "source_frame_index_zero_based": 177,
+    "timestamp_seconds": 5.9,
+    "file": "frames/medium_09_frame_177.png",
+    "sha256": "7eda364a4a2d124251586dba616d5b0105cbec42ee7807b5cd3278ba453635f1",
+    "note": "Transition frame: row control still reads 8, but the payout strip contains ten buckets and the nine-row Medium paytable. Do not caption this as eight rows."
+  },
+  {
+    "mode": "Medium",
+    "rows": 10,
+    "source_frame_index_zero_based": 178,
+    "timestamp_seconds": 5.933333,
+    "file": "frames/medium_10_frame_178.png",
+    "sha256": "d89aaefdac092f461e490110488c44bf700d127fb23fda73525d9e205c8f131e",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 11,
+    "source_frame_index_zero_based": 180,
+    "timestamp_seconds": 6.0,
+    "file": "frames/medium_11_frame_180.png",
+    "sha256": "207db7ca902afb00fb024d0244e724cf575294e568d1429bc5424ad1f60e67c7",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 13,
+    "source_frame_index_zero_based": 181,
+    "timestamp_seconds": 6.033333,
+    "file": "frames/medium_13_frame_181.png",
+    "sha256": "c88fc9b721ce64eddaea137075c9248e99d414b0a92a76cc913a2a54334de9b4",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 15,
+    "source_frame_index_zero_based": 183,
+    "timestamp_seconds": 6.1,
+    "file": "frames/medium_15_frame_183.png",
+    "sha256": "436e2000cb822be42477d9f446d2a4c63125121c37d559da8a8a30b4be4284b3",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 16,
+    "source_frame_index_zero_based": 186,
+    "timestamp_seconds": 6.2,
+    "file": "frames/medium_16_frame_186.png",
+    "sha256": "17d01caab90d725976fc65da5a55b90a61206e33dbf3e5d8b79df49646f83c75",
+    "note": ""
+  },
+  {
+    "mode": "Medium",
+    "rows": 14,
+    "source_frame_index_zero_based": 209,
+    "timestamp_seconds": 6.966667,
+    "file": "frames/medium_14_frame_209.png",
+    "sha256": "170ed53ec370b579322460c5850a0f6aeb1d4d0dbf4f01e69b84b3b361f3e867",
+    "note": "Cursor partly overlaps the row label. Preserve the full frame and video context."
+  },
+  {
+    "mode": "Medium",
+    "rows": 12,
+    "source_frame_index_zero_based": 210,
+    "timestamp_seconds": 7.0,
+    "file": "frames/medium_12_frame_210.png",
+    "sha256": "542cd72e539b6eb00954d06863249dddf334baab1a770735d2ba70b4a87df84c",
+    "note": "Cursor partly overlaps the row label. Preserve the full frame and video context."
+  },
+  {
+    "mode": "High",
+    "rows": 8,
+    "source_frame_index_zero_based": 285,
+    "timestamp_seconds": 9.5,
+    "file": "frames/high_08_frame_285.png",
+    "sha256": "c490891ce91353538e76d6170a1e87e96c95d1eb88a3099ee779ee58f080f475",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 9,
+    "source_frame_index_zero_based": 295,
+    "timestamp_seconds": 9.833333,
+    "file": "frames/high_09_frame_295.png",
+    "sha256": "e31332ba5627a272fbb4f7132433a7ae04ca8a9e04e9102569a6d3f8884385af",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 10,
+    "source_frame_index_zero_based": 298,
+    "timestamp_seconds": 9.933333,
+    "file": "frames/high_10_frame_298.png",
+    "sha256": "0ce700a11a28b5719f2d03e5dd12d6ad3125e57510b061afbd30d957fd34f863",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 11,
+    "source_frame_index_zero_based": 300,
+    "timestamp_seconds": 10.0,
+    "file": "frames/high_11_frame_300.png",
+    "sha256": "b68cfe6973c2a6fbc345ab7fc03474e3e32728a7a5e1e414f3607f0add39eaad",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 12,
+    "source_frame_index_zero_based": 302,
+    "timestamp_seconds": 10.066667,
+    "file": "frames/high_12_frame_302.png",
+    "sha256": "26c55dd5f02b89f32231ac8633f3cd25a28d5fffbe4c21843bf40be87a52fc06",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 13,
+    "source_frame_index_zero_based": 303,
+    "timestamp_seconds": 10.1,
+    "file": "frames/high_13_frame_303.png",
+    "sha256": "02bb5eaa5e33885e26883e22c794b9b68a00df1793b8808c564c568f27ec094a",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 14,
+    "source_frame_index_zero_based": 304,
+    "timestamp_seconds": 10.133333,
+    "file": "frames/high_14_frame_304.png",
+    "sha256": "fbac464227254aef6cc76cccf4c88c493f490ddd3d7b243ab38a6317c892bb15",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 16,
+    "source_frame_index_zero_based": 309,
+    "timestamp_seconds": 10.3,
+    "file": "frames/high_16_frame_309.png",
+    "sha256": "47125855155a03a3f1e084222a01bcd2f52e4bcfc4332bc90db7a4c5fc11c0bf",
+    "note": ""
+  },
+  {
+    "mode": "High",
+    "rows": 15,
+    "source_frame_index_zero_based": 324,
+    "timestamp_seconds": 10.8,
+    "file": "frames/high_15_frame_324.png",
+    "sha256": "ca7bde1a9eb3b11587d2942636a979a2f4644ba446115fb511013928541dc5b2",
+    "note": ""
+  },
+  {
+    "mode": "Degen",
+    "rows": 12,
+    "source_frame_index_zero_based": 381,
+    "timestamp_seconds": 12.7,
+    "file": "frames/degen_12_frame_381.png",
+    "sha256": "b5e94dd557425adefa1a9a8b574309a6dbbe09fa790d8d467b5e5d06d4ab85a8",
+    "note": ""
+  },
+  {
+    "mode": "Extra Degen",
+    "rows": 14,
+    "source_frame_index_zero_based": 405,
+    "timestamp_seconds": 13.5,
+    "file": "frames/extra-degen_14_frame_405.png",
+    "sha256": "38c305329aecf28bd96caee51bca2135aa40cc0c2044b58c666351c418431fb2",
+    "note": ""
+  },
+  {
+    "mode": "Total Degen",
+    "rows": 16,
+    "source_frame_index_zero_based": 435,
+    "timestamp_seconds": 14.5,
+    "file": "frames/total-degen_16_frame_435.png",
+    "sha256": "8b5dc1ddf14cd13545ed37f0d658f4d59bba1aec9d7e949eb6c968033d6e146e",
+    "note": ""
+  }
+]

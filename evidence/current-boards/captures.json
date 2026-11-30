@@ -1,0 +1,452 @@
+[
+  {
+    "file": "normal-8-low.jpg",
+    "captured_at": "2026-11-27T14:03:45.713Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 8,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-9-low.jpg",
+    "captured_at": "2026-11-27T14:03:46.137Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 9,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-10-low.jpg",
+    "captured_at": "2026-11-27T14:03:46.562Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 10,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-11-low.jpg",
+    "captured_at": "2026-11-27T14:03:46.985Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 11,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-12-low.jpg",
+    "captured_at": "2026-11-27T14:03:47.412Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 12,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-13-low.jpg",
+    "captured_at": "2026-11-27T14:03:47.829Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 13,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-14-low.jpg",
+    "captured_at": "2026-11-27T14:03:48.246Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 14,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-15-low.jpg",
+    "captured_at": "2026-11-27T14:03:48.679Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 15,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-16-low.jpg",
+    "captured_at": "2026-11-27T14:03:49.113Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 1,
+    "rows": 16,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-8-medium.jpg",
+    "captured_at": "2026-11-27T14:03:49.545Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 8,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-9-medium.jpg",
+    "captured_at": "2026-11-27T14:03:49.962Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 9,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-10-medium.jpg",
+    "captured_at": "2026-11-27T14:03:50.380Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 10,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-11-medium.jpg",
+    "captured_at": "2026-11-27T14:03:50.795Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 11,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-12-medium.jpg",
+    "captured_at": "2026-11-27T14:03:51.229Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 12,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-13-medium.jpg",
+    "captured_at": "2026-11-27T14:03:51.663Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 13,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-14-medium.jpg",
+    "captured_at": "2026-11-27T14:03:52.087Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 14,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-15-medium.jpg",
+    "captured_at": "2026-11-27T14:03:52.513Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 15,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-16-medium.jpg",
+    "captured_at": "2026-11-27T14:03:52.922Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 2,
+    "rows": 16,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-8-high.jpg",
+    "captured_at": "2026-11-27T14:03:53.355Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 8,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-9-high.jpg",
+    "captured_at": "2026-11-27T14:03:53.785Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 9,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-10-high.jpg",
+    "captured_at": "2026-11-27T14:03:54.221Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 10,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-11-high.jpg",
+    "captured_at": "2026-11-27T14:03:54.646Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 11,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-12-high.jpg",
+    "captured_at": "2026-11-27T14:03:55.070Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 12,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-13-high.jpg",
+    "captured_at": "2026-11-27T14:03:55.496Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 13,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-14-high.jpg",
+    "captured_at": "2026-11-27T14:03:55.921Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 14,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-15-high.jpg",
+    "captured_at": "2026-11-27T14:03:56.346Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 15,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "normal-16-high.jpg",
+    "captured_at": "2026-11-27T14:03:56.771Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 0,
+    "risk": 3,
+    "rows": 16,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "degen-12.jpg",
+    "captured_at": "2026-11-27T14:04:06.758Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 1,
+    "risk_label": "Extreme",
+    "rows": 12,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "extra-degen-14.jpg",
+    "captured_at": "2026-11-27T14:04:07.176Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 2,
+    "risk_label": "Extreme",
+    "rows": 14,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  },
+  {
+    "file": "total-degen-16.jpg",
+    "captured_at": "2026-11-27T14:04:07.586Z",
+    "url": "https://rollbit.com/plinko",
+    "degen": 3,
+    "risk_label": "Extreme",
+    "rows": 16,
+    "balls": 1,
+    "capture_area": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 850
+    }
+  }
+]

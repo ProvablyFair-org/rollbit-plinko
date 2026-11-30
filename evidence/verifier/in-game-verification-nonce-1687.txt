@@ -1,0 +1,16 @@
+// Live JavaScript verification code
+
+const { verify } = require('@roamin/ecvrf')
+const toHex = require('string-hex')
+
+const publicKey = '03c41192ba26b7efafa9c69c941f759690d4fd46761c8424edbad1d5fc2c5c0947'
+const request = 'c1a7f94a-9b9c-4fd2-98d5-ecce295d3895|rollbit:plinko|1687|pfrbplinko27nov2026b'
+const random = '85a5bbe76c0f4fb2e83a195d9dbe2094d8594b82bc3a021271250f6e9a6c1182'
+const proof = '031a7fe8a0091d050346dd03d08c74c42c4c68708da96df5825a9551681b75a999916510171e77a9b47ce3f0567e8a344407c923b6361ca7e336eb7e216ab7a2e03a5ca5a7ffc3a9d642a9b313492d3fd7'
+
+try {
+  const result = verify(publicKey, proof, toHex(request))
+  console.log(result === random ? 'Is Verified' : 'Not Verified')
+} catch (error) {
+  console.log(error)
+}

@@ -1,0 +1,398 @@
+{
+  "scope": "All 30 boards in the January 2023 video are transcribed. 28 match the 2026 configuration value for value, including all 21 Medium, High and Extreme tables; where the video blurs a 6, 8 or 9, the clear mirror slot settles the value. Low 12 and Low 15 each keep one mirror pair blurred on both sides, consistent with the 2026 values. The 2022 and 2024 sources are checked individually. These are dated observations, not a record of every day in between.",
+  "video_boards_transcribed": 30,
+  "video_boards_matching": 28,
+  "video_medium_high_extreme_matching": 21,
+  "video_frames_hashed": 30,
+  "comparisons": [
+    {
+      "id": "2022-launch",
+      "source_file": "evidence/2022/launch-main-b58dbf72.js",
+      "board": "8-3",
+      "status": "match",
+      "values_read_as_today": 9,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "1241/1280",
+      "rtp_percent": 96.953125
+    },
+    {
+      "id": "2022-december",
+      "source_file": "evidence/2022/2022-dec-main-original.js",
+      "board": "8-3",
+      "status": "match",
+      "values_read_as_today": 9,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "1241/1280",
+      "rtp_percent": 96.953125
+    },
+    {
+      "id": "2022-high16",
+      "source_file": "evidence/history/official-high16-20221119.jpg",
+      "board": "16-3",
+      "status": "match",
+      "values_read_as_today": 17,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "317771/327680",
+      "rtp_percent": 96.97601318359375
+    },
+    {
+      "id": "2023-low-08",
+      "source_file": "evidence/2023-video/frames/low_08_frame_045.png",
+      "board": "8-1",
+      "status": "match",
+      "values_read_as_today": 9,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "1267/1280",
+      "rtp_percent": 98.984375
+    },
+    {
+      "id": "2023-low-09",
+      "source_file": "evidence/2023-video/frames/low_09_frame_053.png",
+      "board": "9-1",
+      "status": "match",
+      "values_read_as_today": 10,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "507/512",
+      "rtp_percent": 99.0234375
+    },
+    {
+      "id": "2023-low-10",
+      "source_file": "evidence/2023-video/frames/low_10_frame_062.png",
+      "board": "10-1",
+      "status": "match",
+      "values_read_as_today": 11,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "1267/1280",
+      "rtp_percent": 98.984375
+    },
+    {
+      "id": "2023-low-11",
+      "source_file": "evidence/2023-video/frames/low_11_frame_064.png",
+      "board": "11-1",
+      "status": "match",
+      "values_read_as_today": 12,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "10137/10240",
+      "rtp_percent": 98.994140625
+    },
+    {
+      "id": "2023-low-12",
+      "source_file": "evidence/2023-video/frames/low_12_frame_096.png",
+      "board": "12-1",
+      "status": "match apart from one blurred mirror pair",
+      "values_read_as_today": 10,
+      "blurred_values_settled_by_mirror": 1,
+      "blurred_values_unresolved": 2,
+      "rtp_percent_range": [
+        97.8662109375,
+        98.9404296875
+      ]
+    },
+    {
+      "id": "2023-low-13",
+      "source_file": "evidence/2023-video/frames/low_13_frame_066.png",
+      "board": "13-1",
+      "status": "match",
+      "values_read_as_today": 13,
+      "blurred_values_settled_by_mirror": 1,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "20271/20480",
+      "rtp_percent": 98.9794921875
+    },
+    {
+      "id": "2023-low-14",
+      "source_file": "evidence/2023-video/frames/low_14_frame_067.png",
+      "board": "14-1",
+      "status": "match",
+      "values_read_as_today": 15,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "81069/81920",
+      "rtp_percent": 98.961181640625
+    },
+    {
+      "id": "2023-low-15",
+      "source_file": "evidence/2023-video/frames/low_15_frame_094.png",
+      "board": "15-1",
+      "status": "match apart from one blurred mirror pair",
+      "values_read_as_today": 14,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 2,
+      "rtp_percent_range": [
+        92.843017578125,
+        98.95263671875
+      ]
+    },
+    {
+      "id": "2023-low-16",
+      "source_file": "evidence/2023-video/frames/low_16_frame_069.png",
+      "board": "16-1",
+      "status": "match",
+      "values_read_as_today": 17,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "16213/16384",
+      "rtp_percent": 98.956298828125
+    },
+    {
+      "id": "2023-medium-08",
+      "source_file": "evidence/2023-video/frames/medium_08_frame_165.png",
+      "board": "8-2",
+      "status": "match",
+      "values_read_as_today": 9,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "627/640",
+      "rtp_percent": 97.96875
+    },
+    {
+      "id": "2023-medium-09",
+      "source_file": "evidence/2023-video/frames/medium_09_frame_177.png",
+      "board": "9-2",
+      "status": "match",
+      "values_read_as_today": 10,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "2507/2560",
+      "rtp_percent": 97.9296875
+    },
+    {
+      "id": "2023-medium-10",
+      "source_file": "evidence/2023-video/frames/medium_10_frame_178.png",
+      "board": "10-2",
+      "status": "match",
+      "values_read_as_today": 9,
+      "blurred_values_settled_by_mirror": 2,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "5017/5120",
+      "rtp_percent": 97.98828125
+    },
+    {
+      "id": "2023-medium-11",
+      "source_file": "evidence/2023-video/frames/medium_11_frame_180.png",
+      "board": "11-2",
+      "status": "match",
+      "values_read_as_today": 12,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "10039/10240",
+      "rtp_percent": 98.037109375
+    },
+    {
+      "id": "2023-medium-12",
+      "source_file": "evidence/2023-video/frames/medium_12_frame_210.png",
+      "board": "12-2",
+      "status": "match",
+      "values_read_as_today": 13,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "4013/4096",
+      "rtp_percent": 97.9736328125
+    },
+    {
+      "id": "2023-medium-13",
+      "source_file": "evidence/2023-video/frames/medium_13_frame_181.png",
+      "board": "13-2",
+      "status": "match",
+      "values_read_as_today": 14,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "20077/20480",
+      "rtp_percent": 98.0322265625
+    },
+    {
+      "id": "2023-medium-14",
+      "source_file": "evidence/2023-video/frames/medium_14_frame_209.png",
+      "board": "14-2",
+      "status": "match",
+      "values_read_as_today": 13,
+      "blurred_values_settled_by_mirror": 2,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "40151/40960",
+      "rtp_percent": 98.02490234375
+    },
+    {
+      "id": "2023-medium-15",
+      "source_file": "evidence/2023-video/frames/medium_15_frame_183.png",
+      "board": "15-2",
+      "status": "match",
+      "values_read_as_today": 16,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "16055/16384",
+      "rtp_percent": 97.991943359375
+    },
+    {
+      "id": "2023-medium-16",
+      "source_file": "evidence/2023-video/frames/medium_16_frame_186.png",
+      "board": "16-2",
+      "status": "match",
+      "values_read_as_today": 17,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "321157/327680",
+      "rtp_percent": 98.00933837890625
+    },
+    {
+      "id": "2023-high-08",
+      "source_file": "evidence/2023-video/frames/high_08_frame_285.png",
+      "board": "8-3",
+      "status": "match",
+      "values_read_as_today": 9,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "1241/1280",
+      "rtp_percent": 96.953125
+    },
+    {
+      "id": "2023-high-09",
+      "source_file": "evidence/2023-video/frames/high_09_frame_295.png",
+      "board": "9-3",
+      "status": "match",
+      "values_read_as_today": 10,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "2481/2560",
+      "rtp_percent": 96.9140625
+    },
+    {
+      "id": "2023-high-10",
+      "source_file": "evidence/2023-video/frames/high_10_frame_298.png",
+      "board": "10-3",
+      "status": "match",
+      "values_read_as_today": 11,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "4971/5120",
+      "rtp_percent": 97.08984375
+    },
+    {
+      "id": "2023-high-11",
+      "source_file": "evidence/2023-video/frames/high_11_frame_300.png",
+      "board": "11-3",
+      "status": "match",
+      "values_read_as_today": 11,
+      "blurred_values_settled_by_mirror": 1,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "4961/5120",
+      "rtp_percent": 96.89453125
+    },
+    {
+      "id": "2023-high-12",
+      "source_file": "evidence/2023-video/frames/high_12_frame_302.png",
+      "board": "12-3",
+      "status": "match",
+      "values_read_as_today": 12,
+      "blurred_values_settled_by_mirror": 1,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "4969/5120",
+      "rtp_percent": 97.05078125
+    },
+    {
+      "id": "2023-high-13",
+      "source_file": "evidence/2023-video/frames/high_13_frame_303.png",
+      "board": "13-3",
+      "status": "match",
+      "values_read_as_today": 13,
+      "blurred_values_settled_by_mirror": 1,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "39733/40960",
+      "rtp_percent": 97.00439453125
+    },
+    {
+      "id": "2023-high-14",
+      "source_file": "evidence/2023-video/frames/high_14_frame_304.png",
+      "board": "14-3",
+      "status": "match",
+      "values_read_as_today": 14,
+      "blurred_values_settled_by_mirror": 1,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "39753/40960",
+      "rtp_percent": 97.05322265625
+    },
+    {
+      "id": "2023-high-15",
+      "source_file": "evidence/2023-video/frames/high_15_frame_324.png",
+      "board": "15-3",
+      "status": "match",
+      "values_read_as_today": 16,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "79463/81920",
+      "rtp_percent": 97.000732421875
+    },
+    {
+      "id": "2023-high-16",
+      "source_file": "evidence/2023-video/frames/high_16_frame_309.png",
+      "board": "16-3",
+      "status": "match",
+      "values_read_as_today": 17,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "317771/327680",
+      "rtp_percent": 96.97601318359375
+    },
+    {
+      "id": "2023-degen",
+      "source_file": "evidence/2023-video/frames/degen_12_frame_381.png",
+      "board": "Degen",
+      "status": "match",
+      "values_read_as_today": 13,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "19/20",
+      "rtp_percent": 95.0
+    },
+    {
+      "id": "2023-extra-degen",
+      "source_file": "evidence/2023-video/frames/extra-degen_14_frame_405.png",
+      "board": "Extra Degen",
+      "status": "match",
+      "values_read_as_today": 15,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "38901/40960",
+      "rtp_percent": 94.97314453125
+    },
+    {
+      "id": "2023-total-degen",
+      "source_file": "evidence/2023-video/frames/total-degen_16_frame_435.png",
+      "board": "Total Degen",
+      "status": "match",
+      "values_read_as_today": 17,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "307983/327680",
+      "rtp_percent": 93.98895263671875
+    },
+    {
+      "id": "2024-total-degen",
+      "source_file": "evidence/history/official-total16-20240716-view.jpg",
+      "board": "Total Degen",
+      "status": "match",
+      "values_read_as_today": 17,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "307983/327680",
+      "rtp_percent": 93.98895263671875
+    },
+    {
+      "id": "2024-degen",
+      "source_file": "evidence/history/official-degen12-20241130.jpg",
+      "board": "Degen",
+      "status": "match",
+      "values_read_as_today": 13,
+      "blurred_values_settled_by_mirror": 0,
+      "blurred_values_unresolved": 0,
+      "rtp_fraction": "19/20",
+      "rtp_percent": 95.0
+    }
+  ]
+}

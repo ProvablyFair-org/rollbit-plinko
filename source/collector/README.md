@@ -1,0 +1,11 @@
+# Collector source
+
+Three browser-console scripts were used on 27 November 2026. These are publication copies. Comments and console messages use neutral collection terminology; execution logic is unchanged. Current file hashes are in `manifest.json`. The runner scripts place real wagers and are preserved for methodology, not needed for offline verification.
+
+| File | What it does |
+|---|---|
+| `rollbit-plinko-capture.console.js` | Passive recorder (`tool: "rollbit-plinko-capture"`, `format: 1`, as stamped in the capture file). Wraps the page's `fetch`, `XMLHttpRequest` and its socket and keeps a copy of what the page itself sends and receives: the bet request and answer, the config, the public key, the client seed reads and writes, the nonce lists, and the socket channels `nonces`, `balanceupdate`, `plinko_ball` and `mywagers`. It sends nothing and changes no request or answer. It removes credential-like header values and query values before storing anything. `__rbp.save()` writes the capture file found in `raw/capture/`. |
+| `rollbit-plinko-run.console.js` | Run script for the collection plan's 30 settings (1,650 single-ball rounds at 0.10) plus the added blocks: 4 requests of 10 balls at 0.10 and Low 9 at 0.15 (10 single balls, 2 requests of 10). It takes the last bet request the game itself sent as a template and sends the same request to the same endpoint, changing only `board`, `n` and `wager`, one request at a time, waiting for each answer. It stops before Degen for a manual client-seed change, asks for the nonce list every 25 requests, has a loss limit and a stop button, and saves the recorder file after every setting. It does not record anything itself: the recorder captures its requests like any other. |
+| `rollbit-plinko-run-stake1.console.js` | The same run script with its plan replaced by one block, D1: 20 single balls at a stake of 1 on Medium 16 (`16-2`), played after everything else, to observe the payout rounding at that stake. Currency display and account context are documented in `evidence/account/context.json`. |
+
+The final saved capture is the single raw input in `raw/capture/`. Failed browser-storage backups are recorded as `persist_failed`; they are not lost or failed bets. The recorder exported its in-memory rows, and both checkers confirm all 1,686 accepted requests and 1,740 unique balls.

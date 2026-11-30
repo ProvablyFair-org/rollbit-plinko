@@ -1,0 +1,1307 @@
+{
+ "note": "rounds = balls (one ball per round in the collection plan); slots are 0-based counts of right steps",
+ "boards": [
+  {
+   "board": "8-1",
+   "mode": "Normal / Low",
+   "rows": "8",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 9,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    8
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "8-2",
+   "mode": "Normal / Medium",
+   "rows": "8",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 47,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 9,
+   "slots_observed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "slots_not_observed": [
+    0,
+    8
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "8-3",
+   "mode": "Normal / High",
+   "rows": "8",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 70,
+   "requests": 52,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50,
+    "stake 0.1, 10 ball(s) per request": 20
+   },
+   "valid_proofs_requests": 52,
+   "pre_round_observed_requests": {
+    "public_key": 52,
+    "client_seed": 2,
+    "previous_nonce_state": 52
+   },
+   "replay_matches": 70,
+   "settled_on_float_floor_rule": 70,
+   "settled_at_exact_product": 70,
+   "credited_settlements": 70,
+   "credited_unverifiable": 0,
+   "slots_total": 9,
+   "slots_observed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "slots_not_observed": [
+    8
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "9-1",
+   "mode": "Normal / Low",
+   "rows": "9",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 80,
+   "requests": 62,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50,
+    "stake 0.15, 1 ball(s) per request": 10,
+    "stake 0.15, 10 ball(s) per request": 20
+   },
+   "valid_proofs_requests": 62,
+   "pre_round_observed_requests": {
+    "public_key": 62,
+    "client_seed": 12,
+    "previous_nonce_state": 60
+   },
+   "replay_matches": 80,
+   "settled_on_float_floor_rule": 80,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 78,
+   "credited_unverifiable": 2,
+   "slots_total": 10,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    9
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "9-2",
+   "mode": "Normal / Medium",
+   "rows": "9",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 48
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 48,
+   "credited_unverifiable": 2,
+   "slots_total": 10,
+   "slots_observed": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "slots_not_observed": [
+    0,
+    2,
+    9
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "9-3",
+   "mode": "Normal / High",
+   "rows": "9",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 48
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 48,
+   "credited_unverifiable": 2,
+   "slots_total": 10,
+   "slots_observed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "slots_not_observed": [
+    0,
+    8,
+    9
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "10-1",
+   "mode": "Normal / Low",
+   "rows": "10",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 49,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 11,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    10
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "10-2",
+   "mode": "Normal / Medium",
+   "rows": "10",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 11,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    10
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "10-3",
+   "mode": "Normal / High",
+   "rows": "10",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 41,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 11,
+   "slots_observed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    10
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "11-1",
+   "mode": "Normal / Low",
+   "rows": "11",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 30,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 12,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    10,
+    11
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "11-2",
+   "mode": "Normal / Medium",
+   "rows": "11",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 12,
+   "slots_observed": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    2,
+    10,
+    11
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "11-3",
+   "mode": "Normal / High",
+   "rows": "11",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 12,
+   "slots_observed": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "slots_not_observed": [
+    0,
+    2,
+    9,
+    10,
+    11
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "12-1",
+   "mode": "Normal / Low",
+   "rows": "12",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 13,
+   "slots_observed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "slots_not_observed": [
+    0,
+    10,
+    12
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "12-2",
+   "mode": "Normal / Medium",
+   "rows": "12",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 39,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 13,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    11,
+    12
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "12-3",
+   "mode": "Normal / High",
+   "rows": "12",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 13,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    10,
+    11,
+    12
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "13-1",
+   "mode": "Normal / Low",
+   "rows": "13",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 14,
+   "slots_observed": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    11,
+    12,
+    13
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "13-2",
+   "mode": "Normal / Medium",
+   "rows": "13",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 40,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 14,
+   "slots_observed": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    11,
+    12,
+    13
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "13-3",
+   "mode": "Normal / High",
+   "rows": "13",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 14,
+   "slots_observed": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    4,
+    10,
+    11,
+    12,
+    13
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "14-1",
+   "mode": "Normal / Low",
+   "rows": "14",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 27,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 15,
+   "slots_observed": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    13,
+    14
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "14-2",
+   "mode": "Normal / Medium",
+   "rows": "14",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 15,
+   "slots_observed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    3,
+    12,
+    13,
+    14
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "14-3",
+   "mode": "Normal / High",
+   "rows": "14",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 15,
+   "slots_observed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    12,
+    13,
+    14
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "15-1",
+   "mode": "Normal / Low",
+   "rows": "15",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 16,
+   "slots_observed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    3,
+    12,
+    13,
+    14,
+    15
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "15-2",
+   "mode": "Normal / Medium",
+   "rows": "15",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 16,
+   "slots_observed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    3,
+    12,
+    13,
+    14,
+    15
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "15-3",
+   "mode": "Normal / High",
+   "rows": "15",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 16,
+   "slots_observed": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    4,
+    12,
+    13,
+    14,
+    15
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "16-1",
+   "mode": "Normal / Low",
+   "rows": "16",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 60,
+   "requests": 51,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50,
+    "stake 0.1, 10 ball(s) per request": 10
+   },
+   "valid_proofs_requests": 51,
+   "pre_round_observed_requests": {
+    "public_key": 51,
+    "client_seed": 1,
+    "previous_nonce_state": 51
+   },
+   "replay_matches": 60,
+   "settled_on_float_floor_rule": 60,
+   "settled_at_exact_product": 43,
+   "credited_settlements": 60,
+   "credited_unverifiable": 0,
+   "slots_total": 17,
+   "slots_observed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    3,
+    14,
+    15,
+    16
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "16-2",
+   "mode": "Normal / Medium",
+   "rows": "16",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 70,
+   "requests": 70,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50,
+    "stake 1, 1 ball(s) per request": 20
+   },
+   "valid_proofs_requests": 70,
+   "pre_round_observed_requests": {
+    "public_key": 70,
+    "client_seed": 20,
+    "previous_nonce_state": 70
+   },
+   "replay_matches": 70,
+   "settled_on_float_floor_rule": 70,
+   "settled_at_exact_product": 69,
+   "credited_settlements": 70,
+   "credited_unverifiable": 0,
+   "slots_total": 17,
+   "slots_observed": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    14,
+    15,
+    16
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "16-3",
+   "mode": "Normal / High",
+   "rows": "16",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 50,
+   "actual_rounds_single_ball_at_0_10": 50,
+   "actual_rounds_total": 50,
+   "requests": 50,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 50
+   },
+   "valid_proofs_requests": 50,
+   "pre_round_observed_requests": {
+    "public_key": 50,
+    "client_seed": 0,
+    "previous_nonce_state": 50
+   },
+   "replay_matches": 50,
+   "settled_on_float_floor_rule": 50,
+   "settled_at_exact_product": 50,
+   "credited_settlements": 50,
+   "credited_unverifiable": 0,
+   "slots_total": 17,
+   "slots_observed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    3,
+    13,
+    14,
+    15,
+    16
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "Degen",
+   "mode": "Degen / Extreme",
+   "rows": "12",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 100,
+   "actual_rounds_single_ball_at_0_10": 100,
+   "actual_rounds_total": 100,
+   "requests": 100,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 100
+   },
+   "valid_proofs_requests": 100,
+   "pre_round_observed_requests": {
+    "public_key": 100,
+    "client_seed": 100,
+    "previous_nonce_state": 99
+   },
+   "replay_matches": 100,
+   "settled_on_float_floor_rule": 100,
+   "settled_at_exact_product": 100,
+   "credited_settlements": 99,
+   "credited_unverifiable": 1,
+   "slots_total": 13,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    10,
+    11,
+    12
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "Extra Degen",
+   "mode": "Extra Degen / Extreme",
+   "rows": "14",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 100,
+   "actual_rounds_single_ball_at_0_10": 100,
+   "actual_rounds_total": 100,
+   "requests": 100,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 100
+   },
+   "valid_proofs_requests": 100,
+   "pre_round_observed_requests": {
+    "public_key": 100,
+    "client_seed": 100,
+    "previous_nonce_state": 100
+   },
+   "replay_matches": 100,
+   "settled_on_float_floor_rule": 100,
+   "settled_at_exact_product": 100,
+   "credited_settlements": 100,
+   "credited_unverifiable": 0,
+   "slots_total": 15,
+   "slots_observed": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    11,
+    12,
+    13,
+    14
+   ],
+   "unresolved_records": 0
+  },
+  {
+   "board": "Total Degen",
+   "mode": "Total Degen / Extreme",
+   "rows": "16",
+   "exact_table_available": true,
+   "target_rounds_collection_plan": 100,
+   "actual_rounds_single_ball_at_0_10": 100,
+   "actual_rounds_total": 110,
+   "requests": 101,
+   "rounds_by_kind": {
+    "stake 0.1, 1 ball(s) per request": 100,
+    "stake 0.1, 10 ball(s) per request": 10
+   },
+   "valid_proofs_requests": 101,
+   "pre_round_observed_requests": {
+    "public_key": 101,
+    "client_seed": 101,
+    "previous_nonce_state": 101
+   },
+   "replay_matches": 110,
+   "settled_on_float_floor_rule": 110,
+   "settled_at_exact_product": 110,
+   "credited_settlements": 110,
+   "credited_unverifiable": 0,
+   "slots_total": 17,
+   "slots_observed": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "slots_not_observed": [
+    0,
+    1,
+    2,
+    13,
+    14,
+    15,
+    16
+   ],
+   "unresolved_records": 0
+  }
+ ]
+}

@@ -1,0 +1,2190 @@
+[
+  {
+    "step": 1,
+    "name": "01-normal-low",
+    "action": "Opened game; risk slider minimum, Normal mode.",
+    "captured_at_utc": "2026-11-30T07:10:47.493Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "01-normal-low.jpg",
+    "dom_snapshot": "01-normal-low.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.344"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72166"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:49:11"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/x-crash",
+        "text": ""
+      },
+      {
+        "href": "/x-crash",
+        "text": "X-Crash"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": "Seamen"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": "Seamen"
+      },
+      {
+        "href": "/game/pragmaticexternal:MegaRoulette3000",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:MegaRoulette3000",
+        "text": "Mega Roulette 3000"
+      },
+      {
+        "href": "/game/nolimit:Outsourced2",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:Outsourced2",
+        "text": "Outsourced 2"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "name": "02-normal-medium",
+    "action": "Changed Risk Level from Low to Medium.",
+    "captured_at_utc": "2026-11-30T07:13:51.370Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "02-normal-medium.jpg",
+    "dom_snapshot": "02-normal-medium.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.328"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:46:07"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": "Madame Destiny Megaways"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:TheWildMachine",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:TheWildMachine",
+        "text": "The Wild Machine"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/hacksaw:AikoandtheWindSpirit",
+        "text": ""
+      },
+      {
+        "href": "/game/hacksaw:AikoandtheWindSpirit",
+        "text": "Aiko and the Wind Spirit"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "name": "03-normal-high",
+    "action": "Changed Risk Level from Medium to High.",
+    "captured_at_utc": "2026-11-30T07:13:52.811Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "03-normal-high.jpg",
+    "dom_snapshot": "03-normal-high.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.328"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:46:07"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": "Madame Destiny Megaways"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:TheWildMachine",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:TheWildMachine",
+        "text": "The Wild Machine"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/hacksaw:AikoandtheWindSpirit",
+        "text": ""
+      },
+      {
+        "href": "/game/hacksaw:AikoandtheWindSpirit",
+        "text": "Aiko and the Wind Spirit"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "name": "04-degen",
+    "action": "Changed Degen Level from Normal to Degen.",
+    "captured_at_utc": "2026-11-30T07:14:08.008Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "04-degen.jpg",
+    "dom_snapshot": "04-degen.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.327"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:45:51"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": "Madame Destiny Megaways"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:TwilightPrincess",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:TwilightPrincess",
+        "text": "Twilight Princess"
+      },
+      {
+        "href": "/game/playtech:AdventuresBeyondWonderlandLive",
+        "text": ""
+      },
+      {
+        "href": "/game/playtech:AdventuresBeyondWonderlandLive",
+        "text": "Adventures Beyond Wonderland Live"
+      },
+      {
+        "href": "/game/hacksaw:LePrechaun",
+        "text": ""
+      },
+      {
+        "href": "/game/hacksaw:LePrechaun",
+        "text": "Le Prechaun"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:FloatingDragonDragonBoatFestival",
+        "text": "Floating Dragon - Dragon Boat Festival"
+      },
+      {
+        "href": "/game/hacksaw:LePrechaun",
+        "text": ""
+      },
+      {
+        "href": "/game/hacksaw:LePrechaun",
+        "text": "Le Prechaun"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "name": "05-extra-degen",
+    "action": "Changed Degen Level from Degen to Extra Degen.",
+    "captured_at_utc": "2026-11-30T07:14:19.376Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "05-extra-degen.jpg",
+    "dom_snapshot": "05-extra-degen.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.326"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:45:40"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:BigBassBonanza1000",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BigBassBonanza1000",
+        "text": "Big Bass Bonanza 1000"
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": ""
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": "Zombears"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:TwilightPrincess",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:TwilightPrincess",
+        "text": "Twilight Princess"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/x-crash",
+        "text": ""
+      },
+      {
+        "href": "/x-crash",
+        "text": "X-Crash"
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": "The Crypt 2"
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": ""
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": "Zombears"
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": "The Crypt 2"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "name": "06-total-degen",
+    "action": "Changed Degen Level from Extra Degen to Total Degen.",
+    "captured_at_utc": "2026-11-30T07:14:20.241Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "06-total-degen.jpg",
+    "dom_snapshot": "06-total-degen.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.326"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:45:39"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": "Seamen"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:BigBassBonanza1000",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BigBassBonanza1000",
+        "text": "Big Bass Bonanza 1000"
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": ""
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": "Zombears"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:TwilightPrincess",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:TwilightPrincess",
+        "text": "Twilight Princess"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/x-crash",
+        "text": ""
+      },
+      {
+        "href": "/x-crash",
+        "text": "X-Crash"
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": "The Crypt 2"
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": ""
+      },
+      {
+        "href": "/game/n2games:Zombears",
+        "text": "Zombears"
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:TheCrypt2",
+        "text": "The Crypt 2"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "name": "07-settings",
+    "action": "Opened the game Settings panel from Total Degen.",
+    "captured_at_utc": "2026-11-30T07:14:28.064Z",
+    "url": "https://rollbit.com/plinko",
+    "authentication": "logged out",
+    "screenshot": "07-settings.jpg",
+    "dom_snapshot": "07-settings.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.326"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:45:31"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy RLB"
+      },
+      {
+        "href": "/plinko/provably-fair",
+        "text": "Verification Example"
+      },
+      {
+        "href": "/provably-fair",
+        "text": "Nonces / Seed / PubKey"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "More From Rollbit"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "View All"
+      },
+      {
+        "href": "/providers",
+        "text": "Providers"
+      },
+      {
+        "href": "/providers",
+        "text": "View All"
+      },
+      {
+        "href": "/providers/pragmatic",
+        "text": "1247 Games"
+      },
+      {
+        "href": "/providers/evolution",
+        "text": "713 Games"
+      },
+      {
+        "href": "/providers/rollbit",
+        "text": "12 Games"
+      },
+      {
+        "href": "/providers/nolimit",
+        "text": "142 Games"
+      },
+      {
+        "href": "/providers/playngo",
+        "text": "1 Game"
+      },
+      {
+        "href": "/providers/hacksaw",
+        "text": "211 Games"
+      },
+      {
+        "href": "/providers/relax",
+        "text": "119 Games"
+      },
+      {
+        "href": "/providers/redtiger",
+        "text": "350 Games"
+      },
+      {
+        "href": "/providers/playtech",
+        "text": "340 Games"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BiggerBarnHouseBonanza",
+        "text": "Bigger Barn House Bonanza"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:MadameDestinyMegaways1",
+        "text": "Madame Destiny Megaways"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/x-crash",
+        "text": ""
+      },
+      {
+        "href": "/x-crash",
+        "text": "X-Crash"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": ""
+      },
+      {
+        "href": "/game/nolimit:Seamen",
+        "text": "Seamen"
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:JuicyFruits",
+        "text": "Juicy Fruits"
+      },
+      {
+        "href": "/game/pragmaticexternal:BigBassBonanza1000",
+        "text": ""
+      },
+      {
+        "href": "/game/pragmaticexternal:BigBassBonanza1000",
+        "text": "Big Bass Bonanza 1000"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "name": "08-verification-example",
+    "action": "Followed the Verification Example link; technical code and sample output are preserved as implementation evidence.",
+    "captured_at_utc": "2026-11-30T07:14:45.731Z",
+    "url": "https://rollbit.com/plinko/provably-fair",
+    "authentication": "logged out",
+    "screenshot": "08-verification-example.jpg",
+    "dom_snapshot": "08-verification-example.txt",
+    "links": [
+      {
+        "href": "/",
+        "text": ""
+      },
+      {
+        "href": "/rlb/trade",
+        "text": "Buy / Sell"
+      },
+      {
+        "href": "/rlb/buy-and-burn",
+        "text": "Dashboard"
+      },
+      {
+        "href": "/casino",
+        "text": "Casino"
+      },
+      {
+        "href": "/sports",
+        "text": "Sports"
+      },
+      {
+        "href": "/trade",
+        "text": "Crypto Futures"
+      },
+      {
+        "href": "https://blog.rollbit.com/tag/promotions/",
+        "text": "loudspeakerPromotions"
+      },
+      {
+        "href": "/battles",
+        "text": "BattleBonus Battles"
+      },
+      {
+        "href": "/jackpot",
+        "text": "Jackpot · $1.324"
+      },
+      {
+        "href": "/duel-arena",
+        "text": ""
+      },
+      {
+        "href": "/portfolio",
+        "text": "Crypto Portfolio"
+      },
+      {
+        "href": "/nft/lobby",
+        "text": "NFT"
+      },
+      {
+        "href": "/rlb/lottery",
+        "text": "RLB Lottery · $72165"
+      },
+      {
+        "href": "/races",
+        "text": "$25K Daily Race16:45:14"
+      },
+      {
+        "href": "/sponsorships/faze-clan",
+        "text": "FaZe Sponsorship"
+      },
+      {
+        "href": "/plinko",
+        "text": ""
+      },
+      {
+        "href": "/provably-fair",
+        "text": "here"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/BLAKE_(hash_function)",
+        "text": "BLAKE2b"
+      },
+      {
+        "href": "/support",
+        "text": "Support"
+      },
+      {
+        "href": "/faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "/partnership-program",
+        "text": "Partnership Program"
+      },
+      {
+        "href": "https://blog.rollbit.com/",
+        "text": "Blog"
+      },
+      {
+        "href": "https://help.rollbit.com/",
+        "text": "Help Center"
+      },
+      {
+        "href": "/aml",
+        "text": "AML Policy"
+      },
+      {
+        "href": "/sports-policy",
+        "text": "Sports Policy"
+      },
+      {
+        "href": "/responsible-gaming",
+        "text": "Responsible Gaming"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms-and-conditions",
+        "text": "Terms and Conditions"
+      },
+      {
+        "href": "https://facebook.com/Rollbit",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://x.com/rollbit",
+        "text": "𝕏"
+      },
+      {
+        "href": "https://instagram.com/rollbit",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://discord.gg/Mwx3zqH",
+        "text": "Discord"
+      },
+      {
+        "href": "https://blog.rollbit.com/xmas-drop-rollbit-target-hunter/",
+        "text": "blog.rollbit.com/xmas-d..."
+      }
+    ]
+  }
+]

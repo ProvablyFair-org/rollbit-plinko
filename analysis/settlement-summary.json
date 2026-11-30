@@ -1,0 +1,80 @@
+{
+ "observed_rule": "payout = floor(stake * multiplier * 100) / 100 in IEEE double, per ball (matches every settled ball, see settlement-results.ndjson)",
+ "exact_product_balls": 1615,
+ "classes": [
+  {
+   "classification": "whole_cent_shortfall",
+   "balls": 95,
+   "shortfall_total": "0.95"
+  },
+  {
+   "classification": "fractional_cent_truncation",
+   "balls": 30,
+   "shortfall_total": "0.15"
+  }
+ ],
+ "published_verifier_formula": {
+  "source": "evidence/verifier/verifier.json (Verification Example, \"Total payout\" line)",
+  "formula": "floor(sum(wager * multiplier) * 1e2) / 1e2 per drop",
+  "single_ball_requests": 1680,
+  "single_ball_requests_equal": 1680,
+  "multi_ball_requests": [
+   {
+    "request": 1651,
+    "board": "8-3",
+    "stake": "0.1",
+    "balls": 10,
+    "published_formula_total": "2.33",
+    "paid": "2.33",
+    "paid_less_than_formula": false
+   },
+   {
+    "request": 1652,
+    "board": "8-3",
+    "stake": "0.1",
+    "balls": 10,
+    "published_formula_total": "1.11",
+    "paid": "1.11",
+    "paid_less_than_formula": false
+   },
+   {
+    "request": 1653,
+    "board": "16-1",
+    "stake": "0.1",
+    "balls": 10,
+    "published_formula_total": "1.14",
+    "paid": "1.11",
+    "paid_less_than_formula": true
+   },
+   {
+    "request": 1654,
+    "board": "Total Degen",
+    "stake": "0.1",
+    "balls": 10,
+    "published_formula_total": "0.27",
+    "paid": "0.27",
+    "paid_less_than_formula": false
+   },
+   {
+    "request": 1665,
+    "board": "9-1",
+    "stake": "0.15",
+    "balls": 10,
+    "published_formula_total": "1.47",
+    "paid": "1.42",
+    "paid_less_than_formula": true
+   },
+   {
+    "request": 1666,
+    "board": "9-1",
+    "stake": "0.15",
+    "balls": 10,
+    "published_formula_total": "1.65",
+    "paid": "1.60",
+    "paid_less_than_formula": true
+   }
+  ],
+  "multi_ball_requests_paid_less": 3
+ },
+ "interpretation": "The 95 whole-cent shortfalls come from multiplying in floating point and then flooring; Rollbit's published verification code computes a single ball the same way. The 30 half-cent cases are ordinary truncation to the cent. On multi-ball drops the game floors every ball, while the published code floors the drop total once: 3 of the 6 multi-ball drops were paid less than the published code gives."
+}

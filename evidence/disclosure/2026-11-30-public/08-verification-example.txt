@@ -1,0 +1,129 @@
+- link "rollbit":
+  - /url: /
+  - img "rollbit"
+- generic: Login
+- button "Join Now"
+- button "search":
+  - img "search"
+- generic: Rollbit Coin RLB
+- generic: $0.0653831
+- generic: "-2.12%"
+- link "Buy / Sell":
+  - /url: /rlb/trade
+  - button "Buy / Sell"
+- link "Dashboard":
+  - /url: /rlb/buy-and-burn
+  - button "Dashboard"
+- link "Casino":
+  - /url: /casino
+  - text: Casino
+  - button:
+- link "Sports":
+  - /url: /sports
+  - text: Sports
+  - button:
+- link "Crypto Futures":
+  - /url: /trade
+  - text: Crypto Futures
+  - button:
+- generic: New On Rollbit
+- link "loudspeaker Promotions":
+  - /url: https://blog.rollbit.com/tag/promotions/
+  - img "loudspeaker"
+  - text: Promotions
+- generic: PVP
+- link "Battle Bonus Battles":
+  - /url: /battles
+  - img "Battle"
+  - text: Bonus Battles
+- link "Jackpot · $1.3 24":
+  - /url: /jackpot
+  - text: Jackpot · $1.3
+  - generic: "24"
+- link "Duel Arena":
+  - /url: /duel-arena
+  - img "Duel Arena"
+- generic: More
+- link "Crypto Portfolio":
+  - /url: /portfolio
+  - text: Crypto Portfolio
+- link "NFT":
+  - /url: /nft/lobby
+  - text: NFT
+  - button:
+- link "RLB Lottery · $721 65":
+  - /url: /rlb/lottery
+  - text: RLB Lottery · $721
+  - generic: "65"
+- link "$25K Daily Race 16:45:14":
+  - /url: /races
+  - generic: $25K Daily Race
+  - generic: 16:45:14
+- link "FaZe Sponsorship":
+  - /url: /sponsorships/faze-clan
+  - text: FaZe Sponsorship
+- button:
+- button "Buy Crypto"
+- link "Plinko Screenshot":
+  - /url: /plinko
+  - img "Plinko Screenshot"
+- heading "Provably Fair" [level=1]
+- heading "What does it mean?" [level=3]
+- paragraph: The outcome of each game round is calculated in a deterministic way given a random value as input. This ensures that outcomes can be verified and are not biased against a user.
+- heading "Algorithm" [level=1]
+- paragraph:
+  - text: The random value used in each round is calculated using a verifiable random function (VRF). See
+  - link "here":
+    - /url: /provably-fair
+  - text: for more details and a list of your historical random values.
+- paragraph:
+  - text: The random value is combined with the ball and row number and then hashed using the
+  - link "BLAKE2b":
+    - /url: https://en.wikipedia.org/wiki/BLAKE_(hash_function)
+  - text: function with a digest size of 256 bits. The output is then converted to a floating point number in the unit interval, which determines whether a ball falls to the left or right at each step.
+- heading "Verification Example" [level=1]
+- paragraph: "After a game round is complete and the random value is revealed, the outcome can be reproduced using the following python code. The \"path\" string shows the direction of the ball through each row: \"+\" indicates dropping to the right and \"-\" indicates dropping to the left. The Return to Player (RTP) is also calculated for the given game configuration."
+- generic: "import json import math import pyblake2 balls = 4 rows = 8 random_value = \"c135cddcbbf1d4b341ae0c7387b53583abd0434a5b2f8ad39ddd494b63b0e189\" wager = 1.23 # copy from https://rollbit.com/public/games/plinko/config config = json.loads(\"\"\" {\"name\":\"8-3\",\"rows\":8,\"risk\":3,\"multipliers\":[25,6.7,1.1,0.2,0.1,0.2,1.1,6.7,25]} \"\"\") coefs = [math.comb(config[\"rows\"], i) for i in range(config[\"rows\"] + 1)] print(\"RTP:\", sum([c*m for (c,m) in zip(coefs, config[\"multipliers\"])]) / sum(coefs)) def bytes_to_uniform_float(xs: bytes) -> float: hash = pyblake2.blake2b(xs, digest_size=32).digest() return int.from_bytes(hash[:8], byteorder=\"little\", signed=False) / float(2**64 - 1) def drop_ball(ball: int) -> dict: result = {\"ball\": ball, \"path\": \"\"} position = 0 for row in range(rows): outcome = row_outcome(ball, row) if outcome == \"+\": position += 1 result[\"path\"] += outcome result[\"multiplier\"] = config[\"multipliers\"][position] return result def row_outcome(ball:int, row: int) -> str: full_seed = f\"{random_value}-{ball}-{row}\".encode() r = bytes_to_uniform_float(full_seed) return \"+\" if r > 0.5 else \"-\" results = [drop_ball(i) for i in range(balls)] print(\"Results:\", results) print(\"Total payout:\", math.floor(sum([wager * x[\"multiplier\"] for x in results]) * 1e2) / 1e2)"
+- paragraph: "Sample output:"
+- generic: "RTP: 0.9695312500000001 Results: [{'ball': 0, 'path': '+-++--+-', 'multiplier': 0.1}, {'ball': 1, 'path': '+-+-+-+-', 'multiplier': 0.1}, {'ball': 2, 'path': '++-++-+-', 'multiplier': 0.2}, {'ball': 3, 'path': '+----+--', 'multiplier': 1.1}] Total payout: 1.84"
+- contentinfo:
+  - generic: Rollbit.com is operated by Acacia Tech Ltd, with its address at Unit 207, Heritage Plaza II, Main Street, Charlestown, Nevis.
+  - generic: Rollbit.com operates under license number ALSI-042308006-FII, issued by the Offshore Finance Authority of the State of Anjouan under the Computer Gaming Licensing Act 007 of 2005, with regulatory supervision managed by Anjouan Licensing Services Inc.
+  - generic: Please note that Crypto trading is not considered gambling and therefore not covered by our Gaming license. Rollbit offer these services independently.
+  - generic: Copyright © 2026 rollbit.com. All rights reserved.
+  - iframe:
+    - link:
+      - /url: https://verification.anjouangamingboard.org/validate?domain=rollbit.com&seal_id=b14a72dae9d16e6c608dd867994fb00446b9519227b92e6db503d552ad57ddda4ac3eef9ced9b58c9f56976447da6579&stamp=a74351a7b0cd235260b5433acb9bdf7a
+  - generic: 18+
+  - generic: Platform
+  - link "Support":
+    - /url: /support
+  - link "FAQ":
+    - /url: /faq
+  - link "Partnership Program":
+    - /url: /partnership-program
+  - link "Blog":
+    - /url: https://blog.rollbit.com/
+  - link "Help Center":
+    - /url: https://help.rollbit.com/
+  - generic: About us
+  - link "AML Policy":
+    - /url: /aml
+  - link "Sports Policy":
+    - /url: /sports-policy
+  - link "Responsible Gaming":
+    - /url: /responsible-gaming
+  - link "Privacy Policy":
+    - /url: /privacy
+  - link "Terms and Conditions":
+    - /url: /terms-and-conditions
+  - generic: Community
+  - link "Facebook":
+    - /url: https://facebook.com/Rollbit
+  - link "𝕏":
+    - /url: https://x.com/rollbit
+  - link "Instagram":
+    - /url: https://instagram.com/rollbit
+  - link "Discord":
+    - /url: https://discord.gg/Mwx3zqH
+- region "chat": removed for publication (other players' usernames and messages)

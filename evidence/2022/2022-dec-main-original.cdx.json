@@ -1,0 +1,5 @@
+{
+  "retrieved_at": "2026-11-27T14:06:51.063Z",
+  "url": "https://web.archive.org/cdx/search/cdx?url=rollbit.com%2Fstatic%2Fjs%2Fmain.32d58879.js&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cmimetype%2Cdigest",
+  "body": "[[\"timestamp\",\"original\",\"mimetype\",\"digest\"],\n[\"20221204203022\",\"https://rollbit.com/static/js/main.32d58879.js\",\"application/javascript\",\"MIZ7ZYYINCC2IWLWRLYMQIDAAHXCEJFX\"],\n[\"20221205183812\",\"https://rollbit.com/static/js/main.32d58879.js\",\"application/javascript\",\"D57UCKUFP5UJAVXORTT35CWPSFPHAH7D\"]]\n"
+}

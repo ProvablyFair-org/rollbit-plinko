@@ -1,0 +1,88 @@
+{
+  "captured_utc": "2026-11-29T15:49:11.431972+00:00",
+  "posts_api_total": 328,
+  "archive_total": 328,
+  "unique_archive_urls": 328,
+  "archive_order_matches_api": true,
+  "page_counts": [
+    {
+      "page": 1,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/2/"
+    },
+    {
+      "page": 2,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/3/"
+    },
+    {
+      "page": 3,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/4/"
+    },
+    {
+      "page": 4,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/5/"
+    },
+    {
+      "page": 5,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/6/"
+    },
+    {
+      "page": 6,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/7/"
+    },
+    {
+      "page": 7,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/8/"
+    },
+    {
+      "page": 8,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/9/"
+    },
+    {
+      "page": 9,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/10/"
+    },
+    {
+      "page": 10,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/11/"
+    },
+    {
+      "page": 11,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/12/"
+    },
+    {
+      "page": 12,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/13/"
+    },
+    {
+      "page": 13,
+      "count": 25,
+      "next": "https://blog.rollbit.com/page/14/"
+    },
+    {
+      "page": 14,
+      "count": 3,
+      "next": null
+    }
+  ],
+  "target": {
+    "url": "https://blog.rollbit.com/rollbit-plinko/",
+    "title": "Introducing Rollbit Plinko \ud83c\udf0b",
+    "date": "2022-11-22",
+    "page": 9,
+    "position_on_page": 14,
+    "archive_url": "https://blog.rollbit.com/page/9/",
+    "rank": 214
+  }
+}

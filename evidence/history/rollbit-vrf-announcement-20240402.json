@@ -1,0 +1,21 @@
+{
+  "url": "https://x.com/rollbit/status/1775204982188343529",
+  "retrieved_at": "2026-11-27T14:28:15.050Z",
+  "posts": [
+    {
+      "rect": {
+        "height": 1781.5,
+        "width": 598,
+        "x": 283.5,
+        "y": 43
+      },
+      "text": "Rollbit\n@rollbit\nAnnouncing Provably Fair changes! 🔒\n\nDo you verify every single \"provably fair\" game round that you participate in?\n\nOur research suggests that the majority of players don't do this as existing systems make it unclear what everything means.\n\nWhile you may think your results are provably fair, this can only be true if you've verified the outcome hasn't been tampered with.\n\nWe believe we can resolve this disconnect, making significant changes to our PF systems aimed at ensuring Rollbit is the fairest venue.\n\nToday we release a new PF system based on Verifiable Random Function ('VRF'), for some of our most popular games:\n\n- Mines 💣\n- Plinko ☄️\n- X-Flip 🪙\n- Rollbot Bonanza 🤖\n- NFT Lootboxes 📦\n\nAs part of our growth plans, we continue to pave the path for new and improved technology to support Rollbit.\n\nOur new VRF system improves on existing systems for the following reasons:\n- No need to reveal server seed to verify outcomes ✅\n- Instantly verifiable, to everyone ✅\n- Eliminates any bias concerns; seeds are manipulation-proof ✅\n- 100% deterministic; outcomes for user never change (variance only with user-seed) ✅\n- Allows for game certification when entering new markets ✅\n- Adheres to RFC 6979 and is based on framework used by Google & Chainlink ✅\n- Decentralised verification method, the future of our space ✅\n\nWe hope other operators will follow our lead and make improvements to their existing PF systems.\n\nWelcome to the new gold standard 🔒\n8:53 PM · Apr 2, 2024\n·\n54.7K\n Views\n55\n46\n185\n12\nRelevant\nView quotes",
+      "times": [
+        {
+          "datetime": "2024-04-02T16:53:44.000Z",
+          "text": "8:53 PM · Apr 2, 2024"
+        }
+      ]
+    }
+  ]
+}

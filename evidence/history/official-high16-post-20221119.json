@@ -1,0 +1,31 @@
+{
+  "url": "https://x.com/rollbit/status/1593855340528816128",
+  "retrieved_at": "2026-11-27T14:31:53.844Z",
+  "posts": [
+    {
+      "images": [
+        {
+          "alt": "Square profile picture",
+          "src": "https://pbs.twimg.com/profile_images/1891383082982297600/Lt9EzSQF_x96.jpg"
+        },
+        {
+          "alt": "Image",
+          "src": "https://pbs.twimg.com/media/Fh5aYLwXoAApeYX?format=jpg&name=medium"
+        }
+      ],
+      "rect": {
+        "height": 941.5,
+        "width": 598,
+        "x": 283.5,
+        "y": 43
+      },
+      "text": "Rollbit\n@rollbit\nSuppose you had $100 to play Plinko... \nYou could drop one $100 ball or you could drop 100 $1 balls at once. You could keep the volatility low or go 'Total Degen' and hunt for a 10,000x max win.\n\nShare your Plinko style - I'll drop the balls and give one response the winnings!\n10:35 AM · Nov 19, 2022\n190\n54\n141\nRelevant\nView quotes",
+      "times": [
+        {
+          "datetime": "2022-11-19T06:35:00.000Z",
+          "text": "10:35 AM · Nov 19, 2022"
+        }
+      ]
+    }
+  ]
+}

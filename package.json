@@ -1,0 +1,12 @@
+{
+  "name": "rollbit-plinko-publication-evidence",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT AND CC-BY-4.0",
+  "description": "Preserved sources and offline reproduction of the Rollbit Plinko investigation",
+  "scripts": {
+    "setup": "npm --prefix source/verifier ci --ignore-scripts",
+    "build": "node source/verifier/scripts/check.js build && python3 source/independent/check.py --write && python3 source/independent/check_history.py --write && node source/verifier/scripts/manifest.js",
+    "test": "node source/verifier/scripts/check.js test && python3 source/independent/check.py && python3 source/independent/check_history.py"
+  }
+}

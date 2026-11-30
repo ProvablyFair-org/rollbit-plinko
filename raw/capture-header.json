@@ -1,0 +1,38 @@
+{
+ "tool": "rollbit-plinko-capture",
+ "format": 1,
+ "capture_id": "mwz02uax-bbijsjea",
+ "started": "2026-11-27T13:11:33.609Z",
+ "saved": "2026-11-27T15:36:38.726Z",
+ "page": "/provably-fair",
+ "hooks": {
+  "fetch": true,
+  "xhr": true,
+  "ws_send": true,
+  "ws_ctor": true,
+  "privateSocket": true,
+  "inflate": true
+ },
+ "counts": {
+  "http_seen": 2502,
+  "http_stored": 1798,
+  "ws_seen": {
+   "in:daily_race": 590,
+   "in:ping": 1741,
+   "out:validate": 378,
+   "event:disconnected": 9,
+   "event:connected": 9,
+   "in:user": 9,
+   "in:userstats": 1740,
+   "in:balance": 9,
+   "in:balanceupdate": 1679,
+   "in:nonces": 1679,
+   "in:plinko_ball": 1730,
+   "in:mywagers": 1931
+  },
+  "ws_stored": 7019,
+  "persist_failed": 1472
+ },
+ "errors": [],
+ "rows": "<raw/events.ndjson, one row per line, in order>"
+}

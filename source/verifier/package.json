@@ -1,0 +1,17 @@
+{
+  "name": "rollbit-plinko-evidence-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline checker for the Rollbit Plinko evidence package of 27 Nov 2026: rebuilds every analysis file from raw/ and fails on any byte difference.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/check.js build",
+    "test": "node scripts/check.js test",
+    "summary": "node scripts/check.js summary"
+  },
+  "dependencies": {
+    "@roamin/ecvrf": "0.2.0",
+    "string-hex": "1.0.0"
+  }
+}

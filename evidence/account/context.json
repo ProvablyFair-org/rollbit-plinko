@@ -1,0 +1,24 @@
+{
+  "source": "Screenshots of our test account, the account in every VRF message of the session.",
+  "screenshot_date_utc": "2026-11-29",
+  "captured_at_utc": null,
+  "currency_display": "$",
+  "play_mode": "live play on our test account: 1,740 bets, $194 wagered and $0.29 rakeback",
+  "account_statistics": {
+    "bets_displayed": 1740,
+    "wagered_displayed": "$194",
+    "joined_displayed": "Nov 27, 2026",
+    "source": "evidence/account/plinko-account-stats.png"
+  },
+  "rewards": {
+    "base_rakeback_displayed": "5% of the house edge",
+    "total_rakeback_displayed": "$0.29",
+    "other_rewards_displayed": "$0.00",
+    "sources": [
+      "evidence/account/rakeback-5-percent-tooltip.png",
+      "evidence/account/rakeback-reward-details.png"
+    ],
+    "account_opened": "27 November 2026, the day of the session",
+    "inference": "$0.29 matches 15% (the 5% standard rate plus the 10-point new-account boost) of a 1% house edge on $193.50 wagered: $0.29025. Had the 15% been applied to each board's actual edge, the session would have earned about $0.73."
+  }
+}

@@ -1,0 +1,125 @@
+{
+ "session_id": "mwz02uax-bbijsjea",
+ "recorder": {
+  "tool": "rollbit-plinko-capture",
+  "format": 1,
+  "hooks": {
+   "fetch": true,
+   "xhr": true,
+   "ws_send": true,
+   "ws_ctor": true,
+   "privateSocket": true,
+   "inflate": true
+  },
+  "started_utc": "2026-11-27T13:11:33.609Z",
+  "saved_utc": "2026-11-27T15:36:38.726Z"
+ },
+ "game": "rollbit:plinko",
+ "utc_start": {
+  "first_bet_request": "2026-11-27T13:29:20.173Z",
+  "first_ball_starts_at": "2026-11-27T13:29:20.400797Z"
+ },
+ "utc_end": {
+  "last_bet_answer": "2026-11-27T15:36:36.063Z",
+  "last_ball_finishes_at": "2026-11-27T15:36:41.412106Z"
+ },
+ "currency_as_shown": "$",
+ "play_mode": "live play on our test account: 1,740 bets, $194 wagered and $0.29 rakeback",
+ "account_context": "evidence/account/context.json",
+ "account_pseudonym": "none assigned; the account identifier is the first field of each nonce request string (see analysis/report.md)",
+ "stake_values": [
+  {
+   "stake": "0.1",
+   "requests": 1654,
+   "balls": 1690
+  },
+  {
+   "stake": "0.15",
+   "requests": 12,
+   "balls": 30
+  },
+  {
+   "stake": "1",
+   "requests": 20,
+   "balls": 20
+  }
+ ],
+ "balls_per_request": {
+  "1": 1680,
+  "10": 6
+ },
+ "totals": {
+  "requests": 1686,
+  "balls": 1740,
+  "staked": "193.5",
+  "paid": "158.19",
+  "net": "-35.31"
+ },
+ "opening_balance": {
+  "value": "80.18",
+  "basis": "INFERRED, not observed before round 1: first ball estimated_balance 80.08 plus its stake 0.1; the first balance update (after round 1, which paid back its stake) reads 80.18"
+ },
+ "closing_balance": {
+  "value": "44.87",
+  "basis": "last balance update message, capture row 8810; ledger opening + sum(payout - stake) = 44.87"
+ },
+ "estimated_balance_field": {
+  "first": "80.08",
+  "last": "43.77",
+  "min": "43.18",
+  "max": "81.18"
+ },
+ "public_key": "03c41192ba26b7efafa9c69c941f759690d4fd46761c8424edbad1d5fc2c5c0947",
+ "public_key_reads": 2,
+ "client_seed_periods": [
+  {
+   "client_seed": "",
+   "first_nonce": "1",
+   "last_nonce": "1350"
+  },
+  {
+   "client_seed": "pfrbplinko27nov2026b",
+   "first_nonce": "1351",
+   "last_nonce": "1686"
+  }
+ ],
+ "client_seed_reads": [
+  {
+   "capture_row_i": 6962,
+   "t_utc": "2026-11-27T15:09:00.601Z",
+   "value": {
+    "nonce": 1350,
+    "seed": ""
+   }
+  },
+  {
+   "capture_row_i": 6965,
+   "t_utc": "2026-11-27T15:09:18.048Z",
+   "value": {
+    "nonce": 1350,
+    "seed": "pfrbplinko27nov2026b"
+   }
+  }
+ ],
+ "nonce_range": {
+  "first": 1,
+  "last": 1686,
+  "records": 1686,
+  "gaps": 0
+ },
+ "payout_caps": "not recorded",
+ "bonus_or_reward_terms": {
+  "sources": [
+   "evidence/account/context.json",
+   "evidence/rewards/"
+  ],
+  "base_rakeback_displayed": "5%",
+  "introductory_boost": "10 percentage points for the first 24 hours, according to the saved rewards article"
+ },
+ "rounding_rule": "observed on every ball: floor(stake x multiplier x 100) / 100 in IEEE double. Rollbit's published verification code floors a drop's total once instead; see analysis/settlement-summary.json",
+ "not_in_this_package": [
+  "site exports of game, verification and wallet history",
+  "deposit and withdrawal records"
+ ],
+ "supporting_evidence": "evidence/README.md"
+}

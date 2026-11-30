@@ -1,0 +1,31 @@
+{
+  "url": "https://x.com/rollbit/status/1862859377385844884",
+  "retrieved_at": "2026-11-27T14:39:00.113Z",
+  "posts": [
+    {
+      "images": [
+        {
+          "alt": "Square profile picture",
+          "src": "https://pbs.twimg.com/profile_images/1891383082982297600/Lt9EzSQF_x96.jpg"
+        },
+        {
+          "alt": "Image",
+          "src": "https://pbs.twimg.com/media/GdnF0IYWgAA0fbN?format=jpg&name=medium"
+        }
+      ],
+      "rect": {
+        "height": 642.2890625,
+        "width": 598,
+        "x": 283.5,
+        "y": 43
+      },
+      "text": "Rollbit\n@rollbit\nThe next 1,000x could be on Plinko 🫳\n                                                                         🟠\n6:01 PM · Nov 30, 2024\n·\n4,695\n Views\n9\n4\n56\n1\nRelevant",
+      "times": [
+        {
+          "datetime": "2024-11-30T14:01:00.000Z",
+          "text": "6:01 PM · Nov 30, 2024"
+        }
+      ]
+    }
+  ]
+}

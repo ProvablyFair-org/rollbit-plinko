@@ -1,0 +1,488 @@
+{
+ "formula": "RTP = sum_k C(rows,k) * multiplier[k] / 2^rows, exact rational arithmetic on the multipliers as served (decimal text)",
+ "source": {
+  "file": "raw/configurations/plinko-config-2026-11-15.response-body.json",
+  "sha256": "84893f156670fef0b51aa0ad791cf1494fe4ee12605832b33628ad9d089e3d03"
+ },
+ "observed_rounding_rule": "payout = floor(stake * multiplier * 100) / 100 in IEEE double, per ball (matches every settled ball, see settlement-results.ndjson)",
+ "boards_below_99_percent": 29,
+ "materially_lower_boards": 21,
+ "headline": "All 21 Medium, High and Extreme settings return materially less than 99%; the nine Low settings are close to 99%.",
+ "boards_total": 30,
+ "ranges": {
+  "Low": {
+   "min": {
+    "board": "12-1",
+    "percent_6dp": "98.940430"
+   },
+   "max": {
+    "board": "9-1",
+    "percent_6dp": "99.023438"
+   },
+   "boards": 9
+  },
+  "Medium": {
+   "min": {
+    "board": "9-2",
+    "percent_6dp": "97.929688"
+   },
+   "max": {
+    "board": "11-2",
+    "percent_6dp": "98.037109"
+   },
+   "boards": 9
+  },
+  "High": {
+   "min": {
+    "board": "11-3",
+    "percent_6dp": "96.894531"
+   },
+   "max": {
+    "board": "10-3",
+    "percent_6dp": "97.089844"
+   },
+   "boards": 9
+  },
+  "Extreme": {
+   "min": {
+    "board": "Total Degen",
+    "percent_6dp": "93.988953"
+   },
+   "max": {
+    "board": "Degen",
+    "percent_6dp": "95.000000"
+   },
+   "boards": 3
+  }
+ },
+ "boards": [
+  {
+   "name": "8-1",
+   "mode": "Normal / Low",
+   "rows": "8",
+   "risk": "1",
+   "rtp_fraction": "1267/1280",
+   "rtp_percent_6dp": "98.984375",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "1267/1280",
+    "rtp_percent_6dp": "98.984375",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "8-2",
+   "mode": "Normal / Medium",
+   "rows": "8",
+   "risk": "2",
+   "rtp_fraction": "627/640",
+   "rtp_percent_6dp": "97.968750",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "623/640",
+    "rtp_percent_6dp": "97.343750",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "8-3",
+   "mode": "Normal / High",
+   "rows": "8",
+   "risk": "3",
+   "rtp_fraction": "1241/1280",
+   "rtp_percent_6dp": "96.953125",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "1241/1280",
+    "rtp_percent_6dp": "96.953125",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "9-1",
+   "mode": "Normal / Low",
+   "rows": "9",
+   "risk": "1",
+   "rtp_fraction": "507/512",
+   "rtp_percent_6dp": "99.023438",
+   "below_99_percent": false,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "507/512",
+    "rtp_percent_6dp": "99.023438",
+    "differs_from_table": false
+   },
+   "at_stake_0_15_with_observed_rounding": {
+    "rtp_fraction": "1837/1920",
+    "rtp_percent_6dp": "95.677083"
+   }
+  },
+  {
+   "name": "9-2",
+   "mode": "Normal / Medium",
+   "rows": "9",
+   "risk": "2",
+   "rtp_fraction": "2507/2560",
+   "rtp_percent_6dp": "97.929688",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "2507/2560",
+    "rtp_percent_6dp": "97.929688",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "9-3",
+   "mode": "Normal / High",
+   "rows": "9",
+   "risk": "3",
+   "rtp_fraction": "2481/2560",
+   "rtp_percent_6dp": "96.914063",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "2481/2560",
+    "rtp_percent_6dp": "96.914063",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "10-1",
+   "mode": "Normal / Low",
+   "rows": "10",
+   "risk": "1",
+   "rtp_fraction": "1267/1280",
+   "rtp_percent_6dp": "98.984375",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "2529/2560",
+    "rtp_percent_6dp": "98.789063",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "10-2",
+   "mode": "Normal / Medium",
+   "rows": "10",
+   "risk": "2",
+   "rtp_fraction": "5017/5120",
+   "rtp_percent_6dp": "97.988281",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "5017/5120",
+    "rtp_percent_6dp": "97.988281",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "10-3",
+   "mode": "Normal / High",
+   "rows": "10",
+   "risk": "3",
+   "rtp_fraction": "4971/5120",
+   "rtp_percent_6dp": "97.089844",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "4851/5120",
+    "rtp_percent_6dp": "94.746094",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "11-1",
+   "mode": "Normal / Low",
+   "rows": "11",
+   "risk": "1",
+   "rtp_fraction": "10137/10240",
+   "rtp_percent_6dp": "98.994141",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "1935/2048",
+    "rtp_percent_6dp": "94.482422",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "11-2",
+   "mode": "Normal / Medium",
+   "rows": "11",
+   "risk": "2",
+   "rtp_fraction": "10039/10240",
+   "rtp_percent_6dp": "98.037109",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "10039/10240",
+    "rtp_percent_6dp": "98.037109",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "11-3",
+   "mode": "Normal / High",
+   "rows": "11",
+   "risk": "3",
+   "rtp_fraction": "4961/5120",
+   "rtp_percent_6dp": "96.894531",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "4961/5120",
+    "rtp_percent_6dp": "96.894531",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "12-1",
+   "mode": "Normal / Low",
+   "rows": "12",
+   "risk": "1",
+   "rtp_fraction": "20263/20480",
+   "rtp_percent_6dp": "98.940430",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "20263/20480",
+    "rtp_percent_6dp": "98.940430",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "12-2",
+   "mode": "Normal / Medium",
+   "rows": "12",
+   "risk": "2",
+   "rtp_fraction": "4013/4096",
+   "rtp_percent_6dp": "97.973633",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "1935/2048",
+    "rtp_percent_6dp": "94.482422",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "12-3",
+   "mode": "Normal / High",
+   "rows": "12",
+   "risk": "3",
+   "rtp_fraction": "4969/5120",
+   "rtp_percent_6dp": "97.050781",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "4969/5120",
+    "rtp_percent_6dp": "97.050781",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "13-1",
+   "mode": "Normal / Low",
+   "rows": "13",
+   "risk": "1",
+   "rtp_fraction": "20271/20480",
+   "rtp_percent_6dp": "98.979492",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "40529/40960",
+    "rtp_percent_6dp": "98.947754",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "13-2",
+   "mode": "Normal / Medium",
+   "rows": "13",
+   "risk": "2",
+   "rtp_fraction": "20077/20480",
+   "rtp_percent_6dp": "98.032227",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "39439/40960",
+    "rtp_percent_6dp": "96.286621",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "13-3",
+   "mode": "Normal / High",
+   "rows": "13",
+   "risk": "3",
+   "rtp_fraction": "39733/40960",
+   "rtp_percent_6dp": "97.004395",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "39733/40960",
+    "rtp_percent_6dp": "97.004395",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "14-1",
+   "mode": "Normal / Low",
+   "rows": "14",
+   "risk": "1",
+   "rtp_fraction": "81069/81920",
+   "rtp_percent_6dp": "98.961182",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "4771/5120",
+    "rtp_percent_6dp": "93.183594",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "14-2",
+   "mode": "Normal / Medium",
+   "rows": "14",
+   "risk": "2",
+   "rtp_fraction": "40151/40960",
+   "rtp_percent_6dp": "98.024902",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "40151/40960",
+    "rtp_percent_6dp": "98.024902",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "14-3",
+   "mode": "Normal / High",
+   "rows": "14",
+   "risk": "3",
+   "rtp_fraction": "39753/40960",
+   "rtp_percent_6dp": "97.053223",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "39753/40960",
+    "rtp_percent_6dp": "97.053223",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "15-1",
+   "mode": "Normal / Low",
+   "rows": "15",
+   "risk": "1",
+   "rtp_fraction": "40531/40960",
+   "rtp_percent_6dp": "98.952637",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "40531/40960",
+    "rtp_percent_6dp": "98.952637",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "15-2",
+   "mode": "Normal / Medium",
+   "rows": "15",
+   "risk": "2",
+   "rtp_fraction": "16055/16384",
+   "rtp_percent_6dp": "97.991943",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "16055/16384",
+    "rtp_percent_6dp": "97.991943",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "15-3",
+   "mode": "Normal / High",
+   "rows": "15",
+   "risk": "3",
+   "rtp_fraction": "79463/81920",
+   "rtp_percent_6dp": "97.000732",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "79463/81920",
+    "rtp_percent_6dp": "97.000732",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "16-1",
+   "mode": "Normal / Low",
+   "rows": "16",
+   "risk": "1",
+   "rtp_fraction": "16213/16384",
+   "rtp_percent_6dp": "98.956299",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "79033/81920",
+    "rtp_percent_6dp": "96.475830",
+    "differs_from_table": true
+   }
+  },
+  {
+   "name": "16-2",
+   "mode": "Normal / Medium",
+   "rows": "16",
+   "risk": "2",
+   "rtp_fraction": "321157/327680",
+   "rtp_percent_6dp": "98.009338",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "321157/327680",
+    "rtp_percent_6dp": "98.009338",
+    "differs_from_table": false
+   },
+   "at_stake_1_with_observed_rounding": {
+    "rtp_fraction": "1603601/1638400",
+    "rtp_percent_6dp": "97.876038"
+   }
+  },
+  {
+   "name": "16-3",
+   "mode": "Normal / High",
+   "rows": "16",
+   "risk": "3",
+   "rtp_fraction": "317771/327680",
+   "rtp_percent_6dp": "96.976013",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "317771/327680",
+    "rtp_percent_6dp": "96.976013",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "Degen",
+   "mode": "Degen / Extreme",
+   "rows": "12",
+   "risk": "4",
+   "rtp_fraction": "19/20",
+   "rtp_percent_6dp": "95.000000",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "19/20",
+    "rtp_percent_6dp": "95.000000",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "Extra Degen",
+   "mode": "Extra Degen / Extreme",
+   "rows": "14",
+   "risk": "5",
+   "rtp_fraction": "38901/40960",
+   "rtp_percent_6dp": "94.973145",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "38901/40960",
+    "rtp_percent_6dp": "94.973145",
+    "differs_from_table": false
+   }
+  },
+  {
+   "name": "Total Degen",
+   "mode": "Total Degen / Extreme",
+   "rows": "16",
+   "risk": "6",
+   "rtp_fraction": "307983/327680",
+   "rtp_percent_6dp": "93.988953",
+   "below_99_percent": true,
+   "at_stake_0_10_with_observed_rounding": {
+    "rtp_fraction": "307983/327680",
+    "rtp_percent_6dp": "93.988953",
+    "differs_from_table": false
+   }
+  }
+ ]
+}

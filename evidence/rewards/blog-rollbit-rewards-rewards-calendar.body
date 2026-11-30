@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>2023 Rollbit Rewards Update: Rewards Calendar 👑</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="HandheldFriendly" content="True" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" type="text/css" href="https://blog.rollbit.com/assets/built/screen.css?v=9ukp2fk6xkkHiyu8" />
+
+    <meta name="description" content="This blog gives a quick rundown on Rollbit&#x27;s Rewards Calendar and also the latest iteration of Rollbit Rewards including a Weekly and Monthly bonus">
+    <link rel="icon" href="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w256h256/2021/07/rsz_1rollbit_avatar.png" type="image/png">
+    <link rel="canonical" href="https://blog.rollbit.com/rollbit-rewards-rewards-calendar/">
+    <meta name="robots" content="max-image-preview:large">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Rollbit Blog">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="2023 Rollbit Rewards Update: Rewards Calendar 👑">
+    <meta property="og:description" content="This blog gives a quick rundown on Rollbit&#x27;s Rewards Calendar and also the latest iteration of Rollbit Rewards including a Weekly and Monthly bonus">
+    <meta property="og:url" content="https://blog.rollbit.com/rollbit-rewards-rewards-calendar/">
+    <meta property="og:image" content="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/rewards2.png">
+    <meta property="article:published_time" content="2023-01-13T23:14:25.000Z">
+    <meta property="article:modified_time" content="2024-02-01T09:05:20.000Z">
+    <meta property="article:publisher" content="https://www.facebook.com/Rollbit">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="2023 Rollbit Rewards Update: Rewards Calendar 👑">
+    <meta name="twitter:description" content="This blog gives a quick rundown on Rollbit&#x27;s Rewards Calendar and also the latest iteration of Rollbit Rewards including a Weekly and Monthly bonus">
+    <meta name="twitter:url" content="https://blog.rollbit.com/rollbit-rewards-rewards-calendar/">
+    <meta name="twitter:image" content="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/rewards2.png">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Michael">
+    <meta name="twitter:site" content="@rollbit">
+    <meta name="twitter:creator" content="@M1chaelM0">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Rollbit Blog",
+        "url": "https://blog.rollbit.com/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2021/03/Logo-1.png",
+            "width": 113,
+            "height": 32
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Michael",
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2022/10/Rollbit-Logo-Thumbnail.jpg",
+            "width": 1024,
+            "height": 1024
+        },
+        "url": "https://blog.rollbit.com/author/michael/",
+        "sameAs": [
+            "https://rollbit.com/",
+            "https://x.com/M1chaelM0"
+        ]
+    },
+    "headline": "2023 Rollbit Rewards Update: Rewards Calendar 👑",
+    "url": "https://blog.rollbit.com/rollbit-rewards-rewards-calendar/",
+    "datePublished": "2023-01-13T23:14:25.000Z",
+    "dateModified": "2024-02-01T09:05:20.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w1200/2023/01/rewards2.png",
+        "width": 1200,
+        "height": 675
+    },
+    "description": "Happy New Year! 2022 was a massive year for us at Rollbit, and we are looking forward to what we can achieve this year!\n\n\n‌‌Rewards Calendar\n\nRollbit's latest rewards iteration includes a Rewards Calendar where rewards will be split up and can be claimed over a period of time. I am going to break down those time frames and how the calendar works!‌‌\n\n\nEach day, at midnight, 8am and 4pm UTC, users will be able to claim their Rewards Calendar. If they choose, they can claim all 3 of the rewards at ",
+    "mainEntityOfPage": "https://blog.rollbit.com/rollbit-rewards-rewards-calendar/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 6.80">
+    <link rel="alternate" type="application/rss+xml" title="Rollbit Blog" href="https://blog.rollbit.com/rss/">
+    <script defer src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://blog.rollbit.com/" data-key="44196111266036f157f5e94735" data-api="https://rollbit.ghost.io/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><style id="gh-members-styles">.gh-post-upgrade-cta-content,
+.gh-post-upgrade-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    width: 100%;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.gh-post-upgrade-cta-content {
+    border-radius: 8px;
+    padding: 40px 4vw;
+}
+
+.gh-post-upgrade-cta h2 {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -0.2px;
+    margin: 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta p {
+    margin: 20px 0 0;
+    padding: 0;
+}
+
+.gh-post-upgrade-cta small {
+    font-size: 16px;
+    letter-spacing: -0.2px;
+}
+
+.gh-post-upgrade-cta a {
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 500;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a:hover {
+    color: #ffffff;
+    opacity: 0.8;
+    box-shadow: none;
+    text-decoration: underline;
+}
+
+.gh-post-upgrade-cta a.gh-btn {
+    display: block;
+    background: #ffffff;
+    text-decoration: none;
+    margin: 28px 0 0;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.gh-post-upgrade-cta a.gh-btn:hover {
+    opacity: 0.92;
+}</style>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="44196111266036f157f5e94735" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://rollbit.ghost.io/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://blog.rollbit.com/webmentions/receive/" rel="webmention">
+    <script defer src="/public/cards.min.js?v=mLGdiz8Ij-Hk3ydN"></script>
+    <link rel="stylesheet" type="text/css" href="/public/cards.min.css?v=cxfuODurji2bBYMs">
+    <script defer src="/public/member-attribution.min.js?v=AKG4hWena9j3yX3I"></script>
+    <script defer src="/public/ghost-stats.min.js?v=GjA0fyDfVPF71jEZ" data-stringify-payload="false" data-datasource="analytics_events" data-storage="localStorage" data-host="https://blog.rollbit.com/.ghost/analytics/api/v1/page_hit"  tb_site_uuid="79b7bdda-a999-40e7-84e2-242dfeef8359" tb_post_uuid="38d0db44-f630-4c3b-9f78-b7e0cf166312" tb_post_type="post" tb_member_uuid="undefined" tb_member_status="undefined" tb_gift_link=""></script><style>:root {--ghost-accent-color:#eda22f;}</style>
+    <script>document.documentElement.classList.add('dark-mode');</script>
+
+<style>
+    h2 { font-family: ‘var(--font-serif)’;
+font-weight: bold;
+font-style: normal;
+color: #ffaf18 !important;
+}
+</style>
+
+<style>
+    h3 { font-family: ‘var(--font-serif)’;
+font-weight: bold;
+font-style: normal;
+color: #ffaf18 !important;
+}
+</style>
+
+</head>
+<body class="post-template">
+<div class="viewport">
+
+    <header id="gh-head" class="gh-head has-cover">
+        <nav class="gh-head-inner inner gh-container">
+
+            <div class="gh-head-brand">
+                <a class="gh-head-logo" href="https://blog.rollbit.com">
+                        <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2021/03/Logo-1.png" alt="Rollbit Blog" />
+                </a>
+                <a class="gh-burger" role="button">
+                    <div class="gh-burger-box">
+                        <div class="gh-burger-inner"></div>
+                    </div>
+                </a>
+            </div>
+            <div class="gh-head-menu">
+                <ul class="nav">
+    <li class="nav-home"><a href="https://blog.rollbit.com/">Home</a></li>
+    <li class="nav-promotions"><a href="https://blog.rollbit.com/tag/promotions/">Promotions</a></li>
+    <li class="nav-go-to-rollbit-com"><a href="https://rollbit.com/">Go to Rollbit.com</a></li>
+</ul>
+
+            </div>
+            <div class="gh-head-actions">
+                <div class="gh-social">
+                        <a class="gh-social-twitter" href="https://x.com/rollbit" title="Twitter" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M30.063 7.313c-.813 1.125-1.75 2.125-2.875 2.938v.75c0 1.563-.188 3.125-.688 4.625a15.088 15.088 0 0 1-2.063 4.438c-.875 1.438-2 2.688-3.25 3.813a15.015 15.015 0 0 1-4.625 2.563c-1.813.688-3.75 1-5.75 1-3.25 0-6.188-.875-8.875-2.625.438.063.875.125 1.375.125 2.688 0 5.063-.875 7.188-2.5-1.25 0-2.375-.375-3.375-1.125s-1.688-1.688-2.063-2.875c.438.063.813.125 1.125.125.5 0 1-.063 1.5-.25-1.313-.25-2.438-.938-3.313-1.938a5.673 5.673 0 0 1-1.313-3.688v-.063c.813.438 1.688.688 2.625.688a5.228 5.228 0 0 1-1.875-2c-.5-.875-.688-1.813-.688-2.75 0-1.063.25-2.063.75-2.938 1.438 1.75 3.188 3.188 5.25 4.25s4.313 1.688 6.688 1.813a5.579 5.579 0 0 1 1.5-5.438c1.125-1.125 2.5-1.688 4.125-1.688s3.063.625 4.188 1.813a11.48 11.48 0 0 0 3.688-1.375c-.438 1.375-1.313 2.438-2.563 3.188 1.125-.125 2.188-.438 3.313-.875z"/></svg>
+</a>
+                </div>
+
+                    <a class="gh-head-button" href="#/portal">Subscribe</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        
+
+
+
+<article class="article post">
+
+    <header class="article-header gh-canvas">
+
+
+        <h1 class="article-title">2023 Rollbit Rewards Update: Rewards Calendar 👑</h1>
+
+
+        <div class="article-byline">
+            <section class="article-byline-content">
+                <ul class="author-list">
+                    <li class="author-list-item">
+                        <a href="/author/michael/" class="author-avatar">
+                            <img class="author-profile-image" src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w100/2022/10/Rollbit-Logo-Thumbnail.jpg" alt="Michael" />
+                        </a>
+                    </li>
+                </ul>
+                <div class="article-byline-meta">
+                    <h4 class="author-name"><a href="/author/michael/">Michael</a></h4>
+                    <div class="byline-meta-content">
+                        <time class="byline-meta-date" datetime="2023-01-13">Jan 13, 2023</time>
+                        <span class="byline-reading-time"><span class="bull">&bull;</span> 5 min read</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <figure class="article-image">
+            <img
+                srcset="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w300/2023/01/rewards2.png 300w,
+                        https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2023/01/rewards2.png 600w,
+                        https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w1000/2023/01/rewards2.png 1000w,
+                        https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w2000/2023/01/rewards2.png 2000w"
+                sizes="(min-width: 1400px) 1400px, 92vw"
+                src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w2000/2023/01/rewards2.png"
+                alt="2023 Rollbit Rewards Update: Rewards Calendar 👑"
+            />
+        </figure>
+    </header>
+
+    <section class="gh-content gh-canvas">
+        <p>Happy New Year! 2022 was a massive year for us at Rollbit, and we are looking forward to what we can achieve this year!</p><h3 id="%E2%80%8C%E2%80%8Crewards-calendar">‌‌Rewards Calendar</h3><p>Rollbit's latest rewards iteration includes a <a href="https://rollbit.com/rewards?ref=blog.rollbit.com">Rewards Calendar</a> where rewards will be split up and can be claimed over a period of time. I am going to break down those time frames and how the calendar works!‌‌</p><p><br>Each day, at midnight, 8am and 4pm UTC, users will be able to claim their Rewards Calendar. If they choose, they can claim all 3 of the rewards at the end of the day. ‌‌Upon each claim of the calendar, users will receive 1 hour of +15% Rakeboost, which acts as rakeback and gives users a % of the house edge back! <em>An example would be placing $100 on X-Roulette which has a 5% house edge, the user would receive $0.75 in Rakeboost!</em></p><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/rewardscalendar-3.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"><span style="white-space: pre-wrap;">Rewards Calendar</span></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Here's what the Rewards Calendar looks like! Users are able to hover over each checkmark and see how much they received at that time. The "pending rewards" outlines how much the user has waiting to be claimed!</span></p></div>
+                
+            </div>
+        </div><div class="kg-card kg-callout-card kg-callout-card-grey"><div class="kg-callout-emoji">🤯</div><div class="kg-callout-text"><b><strong style="white-space: pre-wrap;">Fun Fact:</strong></b> Since the Rewards Calendar was launched, Rollbit has more than doubled their active playerbase!</div></div><h3 id="rewards-breakdown">Rewards Breakdown</h3><p>I will be outlining all of the different types of rewards that Rollbit offers, as well as how users can claim them!</p><h3 id="rakeback"><em>Rakeback:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/rakeback-3.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Rakeback is a reward credited to users based on the house edge of the games they are playing. Rollbit offers 5% Rakeback on all bets, and this can be claimed every 30 minutes via the rewards page or dropdown. When claiming Rakeback, 50% of the amount is credited to the user's balance immediately, with 50% being credited to the Rewards Calendar split over 3 days!</span></p></div>
+                
+            </div>
+        </div><h3 id="daily-bonus"><em>Daily Bonus:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/daily-1.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Every 24 hours, users are able to claim a Daily Bonus. This Daily Bonus is based on their past 24 hours of wagering, their profit and loss, and also the games they play. If a user doesn't claim their bonus, it's claim will be based on up to the last 72 hours since the previous claim. Anything from before this 72 hour period will be lost. The Daily Bonus was recently buffed and now accounts for a large chunk of a users rewards!</span><br><span style="white-space: pre-wrap;">When claiming the Daily Bonus, 20% of the reward will be credited to the user's balance immediately, with 80% being added to the Rewards Calendar split over 7 days.</span></p></div>
+                
+            </div>
+        </div><h3 id="rank-up-bonus"><em>Rank-Up Bonus:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/smrank-2.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Rank-Up Bonuses are rewards given when users reach certain milestones of total wagered amount on Rollbit. Each bonus is based off the individuals Profit and Loss, and the difference in wager from the previous rank. As users work their way up to the higher ranks, their rank-up rewards will increase!</span></p><p><span style="white-space: pre-wrap;">When claiming the Rank-Up Bonus, 20% of the reward will be credited to the user's balance immediately, with 80% being added to the Rewards Calendar split over 21 days.</span></p></div>
+                
+            </div>
+        </div><h3 id="weekly-bonus"><em>Weekly Bonus:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/weekly-1.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Rollbit's latest rewards iteration sees the implementation of Weekly Bonuses! A fan favourite in the Crypto Casino industry, and something we are sure our players will love!</span></p><p><span style="white-space: pre-wrap;">The Weekly Bonus is a personalised bonus based on your recent activity on Rollbit. One of the main factors is your recent P&amp;L, and lossback is included within your Weekly Bonus. You can add a Weekly Bonus to your calendar once every 7 days.</span></p><p><span style="white-space: pre-wrap;">We aim to release these bonuses every weekend</span></p><p><span style="white-space: pre-wrap;">Upon claiming the Weekly Bonus, 20% will be credited to your balance immediately, with 80% being added to the Rewards Calendar split over 7 days!</span></p></div>
+                
+            </div>
+        </div><p>‌</p><h3 id="monthly-bonus"><em>Monthly Bonus:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/monthly-1.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Not only do Rollbit now offer Weekly Bonuses, we also offer Monthly Bonuses! The Monthly Bonus is a personalised bonus based on your recent activity on Rollbit. One of the main factors is your recent P&amp;L, lossback is included within your Monthly Bonus. You can add a Monthly Bonus to your calendar once every month.</span></p><p><span style="white-space: pre-wrap;">We aim to release the Monthly Bonus bonus at the start of each month!</span></p><p><span style="white-space: pre-wrap;">Upon claiming the Monthly bonus, 20% will be credited to your balance immediately, with 80% being added to the Rewards Calendar split over 30 days!</span></p></div>
+                
+            </div>
+        </div><h3 id="rakeboost"><em>Rakeboost:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/rakeboost-1.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Rakeboost is boosted Rakeback credited to users accounts upon claiming specific bonuses. Any additional rewards earnt through Rakeboost are added to the figure for Rakeback</span><br><b><strong style="white-space: pre-wrap;">Rakeboost:</strong></b><br><span style="white-space: pre-wrap;">- New users receive +10% Rakeboost for 24 hours</span><br><span style="white-space: pre-wrap;">- Claiming Daily Bonus gives +10% Rakeboost for 60 minutes</span><br><span style="white-space: pre-wrap;">- Claiming Weekly Bonus gives +10% Rakeboost for 60 minutes</span><br><span style="white-space: pre-wrap;">- Claiming Monthly Bonus gives +10% Rakeboost for 4 hours</span><br><span style="white-space: pre-wrap;">- Each Rewards Calendar claim gives +15% Rakeboost for 60 minutes</span></p></div>
+                
+            </div>
+        </div><h3 id="rollback"><em>Rollback:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/rolbback.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Rollback is the same as Rakeback; it is a reward credited to users based on the house edge of the games they are playing.</span><br><span style="white-space: pre-wrap;">Rollback is one of the utilities of Rollbit's first NFT collection, Rollbots. Each Rollbot offers up to 10% Rollback. Users need to 'link' their Rollbot to their profile in order to activate the Rollback utility. Learn more about Rollback </span><a href="https://whitepaper.rollbot.com/rollbot/rollbots-v1/utility/rollback?ref=blog.rollbit.com"><span style="white-space: pre-wrap;">here</span></a><span style="white-space: pre-wrap;">.</span><br><br><span style="white-space: pre-wrap;">Rollback can be claimed every 30 minutes, and upon claiming, 50% is added to the users balance immediately, with the other 50% being added to the Rewards Calendar split over 3 days!</span></p></div>
+                
+            </div>
+        </div><h3 id="daily-race"><em>Daily Race:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/looso.png" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><span style="white-space: pre-wrap;">Each day, Rollbit hosts a $25,000 Daily Race with the top 50 players receiving a prize. First place takes home a massive $10,000!</span><br><br><span style="white-space: pre-wrap;">This reward can be claimed on the Rewards page. Upon being claimed, 20% of the prize will be credited to the users balance immediately, with 80% being added to the Rewards Calendar split over 14 days!</span></p></div>
+                
+            </div>
+        </div><h3 id="free-sidebets"><em>Free Sidebets:</em></h3><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/freesidebet.png" width="188" height="151" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"><p><a href="https://blog.rollbit.com/slot-sidebets"><span style="white-space: pre-wrap;">Sidebets</span></a><span style="white-space: pre-wrap;"> are one of Rollbit's newest and most innovative features, allowing players to bet on the outcome of a slot spin for the first time ever!</span></p><p><span style="white-space: pre-wrap;">Players can bet on whether the outcome will be above or below a set multiplier. Should the Sidebet be successful, the user receives the profit that the Sidebet pays!</span><br><br><span style="white-space: pre-wrap;">Free Sidebets were first implemented with a </span><b><strong style="white-space: pre-wrap;">$5,000,000 giveaway</strong></b><span style="white-space: pre-wrap;"> during December 2022, with $2,500,000 being allocated to free Sidebets!</span></p><p><span style="white-space: pre-wrap;">We plan on giving out more free Sidebets on a regular basis!</span><br><span style="white-space: pre-wrap;">Check out all the Sidebet-supported slots </span><a href="https://rollbit.com/category/sidebets?ref=blog.rollbit.com"><span style="white-space: pre-wrap;">here</span></a><span style="white-space: pre-wrap;">.</span></p></div>
+                
+            </div>
+        </div><hr><p><strong>How to claim your rewards: </strong><br>There are 2 methods to claim the rewards. Users can either simply use the dropdown at the top left of the screen on Rollbit, or can see a full dashboard <a href="https://rollbit.com/rewards?ref=blog.rollbit.com">here</a>.</p><div class="kg-card kg-product-card">
+            <div class="kg-product-card-container">
+                <img src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/2023/01/ezgif.com-gif-maker-8.gif" class="kg-product-card-image" loading="lazy">
+                <div class="kg-product-card-title-container">
+                    <h4 class="kg-product-card-title"></h4>
+                </div>
+                
+
+                <div class="kg-product-card-description"></div>
+                
+            </div>
+        </div><div class="kg-card kg-button-card kg-align-center"><a href="https://rollbit.com/rewards?ref=blog.rollbit.com" class="kg-btn kg-btn-accent">Go to Rewards</a></div><p>Have any questions? <br>- Join the <a href="https://discord.gg/rollbots?ref=blog.rollbit.com">Rollbit Discord</a></p><hr><p>-The Rollbit Team</p>
+    </section>
+
+
+</article>
+
+<section class="footer-cta">
+    <div class="inner">
+        <h2>Sign up for more like this.</h2>
+        <a class="footer-cta-button" href="#/portal">
+            <div>Enter your email</div>
+            <span>Subscribe</span>
+        </a>
+    </div>
+</section>
+
+
+<aside class="read-more-wrap">
+    <div class="read-more inner">
+
+
+                    
+<article class="post-card post ">
+
+    <a class="post-card-image-link" href="/xmas-drop-rollbit-target-hunter/">
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w300/2026/11/xmasdropTH.png 300w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2026/11/xmasdropTH.png 600w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w1000/2026/11/xmasdropTH.png 1000w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w2000/2026/11/xmasdropTH.png 2000w"
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2026/11/xmasdropTH.png"
+            alt="Xmas Drop Rollbit Target Hunter"
+            loading="lazy"
+        />
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/xmas-drop-rollbit-target-hunter/">
+            <header class="post-card-header">
+                <h2 class="post-card-title">Xmas Drop Rollbit Target Hunter</h2>
+            </header>
+            <section class="post-card-excerpt">
+                <p>Take part in this Target Hunter promotion on Xmas Drop Rollbit by Hacksaw, and earn a share of the $8,000 prize pool.</p>
+            </section>
+        </a>
+
+        <footer class="post-card-meta">
+            <ul class="author-list">
+                <li class="author-list-item">
+                    <a href="/author/michael/" class="static-avatar">
+                        <img class="author-profile-image" src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w100/2022/10/Rollbit-Logo-Thumbnail.jpg" alt="Michael" />
+                    </a>
+                </li>
+            </ul>
+            <div class="post-card-byline-content">
+                <span><a href="/author/michael/">Michael</a></span>
+                <span class="post-card-byline-date"><time datetime="2026-11-25">Nov 25, 2026</time> <span class="bull">&bull;</span> 1 min read</span>
+            </div>
+        </footer>
+
+    </div>
+
+</article>
+                    
+<article class="post-card post ">
+
+    <a class="post-card-image-link" href="/daily-community-events-week-68/">
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w300/2026/11/eventsNew1-1.png 300w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2026/11/eventsNew1-1.png 600w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w1000/2026/11/eventsNew1-1.png 1000w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w2000/2026/11/eventsNew1-1.png 2000w"
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2026/11/eventsNew1-1.png"
+            alt="Daily Community Events: Week 68"
+            loading="lazy"
+        />
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/daily-community-events-week-68/">
+            <header class="post-card-header">
+                <h2 class="post-card-title">Daily Community Events: Week 68</h2>
+            </header>
+            <section class="post-card-excerpt">
+                <p>Earn prizes in our free and unique discord events every single day!</p>
+            </section>
+        </a>
+
+        <footer class="post-card-meta">
+            <ul class="author-list">
+                <li class="author-list-item">
+                    <a href="/author/staron/" class="static-avatar">
+                        <img class="author-profile-image" src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w100/2025/07/rb.jpg" alt="Staron" />
+                    </a>
+                </li>
+            </ul>
+            <div class="post-card-byline-content">
+                <span><a href="/author/staron/">Staron</a></span>
+                <span class="post-card-byline-date"><time datetime="2026-11-23">Nov 23, 2026</time> <span class="bull">&bull;</span> 1 min read</span>
+            </div>
+        </footer>
+
+    </div>
+
+</article>
+                    
+<article class="post-card post ">
+
+    <a class="post-card-image-link" href="/fire-in-the-hole-4-promotion/">
+        <img class="post-card-image"
+            srcset="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w300/2026/11/fith4100x.png 300w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2026/11/fith4100x.png 600w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w1000/2026/11/fith4100x.png 1000w,
+                    https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w2000/2026/11/fith4100x.png 2000w"
+            sizes="(max-width: 1000px) 400px, 800px"
+            src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w600/2026/11/fith4100x.png"
+            alt="$15,000 Fire In The Hole 4 Promotion"
+            loading="lazy"
+        />
+    </a>
+
+    <div class="post-card-content">
+
+        <a class="post-card-content-link" href="/fire-in-the-hole-4-promotion/">
+            <header class="post-card-header">
+                <h2 class="post-card-title">$15,000 Fire In The Hole 4 Promotion</h2>
+            </header>
+            <section class="post-card-excerpt">
+                <p>Take part in this promotion on Fire In The Hole 4, and receive up to $3,500 for 1st place. The top 40 users with the most 100x wins will receive a share of the $15,000 Prize Pool!</p>
+            </section>
+        </a>
+
+        <footer class="post-card-meta">
+            <ul class="author-list">
+                <li class="author-list-item">
+                    <a href="/author/michael/" class="static-avatar">
+                        <img class="author-profile-image" src="https://storage.ghost.io/c/79/b7/79b7bdda-a999-40e7-84e2-242dfeef8359/content/images/size/w100/2022/10/Rollbit-Logo-Thumbnail.jpg" alt="Michael" />
+                    </a>
+                </li>
+            </ul>
+            <div class="post-card-byline-content">
+                <span><a href="/author/michael/">Michael</a></span>
+                <span class="post-card-byline-date"><time datetime="2026-11-17">Nov 17, 2026</time> <span class="bull">&bull;</span> 2 min read</span>
+            </div>
+        </footer>
+
+    </div>
+
+</article>
+
+    </div>
+</aside>
+
+
+    </main>
+
+    <footer class="site-footer outer">
+        <div class="inner">
+            <section class="copyright"><a href="https://blog.rollbit.com">Rollbit Blog</a> &copy; 2026</section>
+            <nav class="site-footer-nav">
+                
+            </nav>
+            <div><a href="https://ghost.org/" target="_blank" rel="noopener">Powered by Ghost</a></div>
+        </div>
+    </footer>
+
+</div>
+
+
+<script
+    src="https://code.jquery.com/jquery-3.5.1.min.js"
+    integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0="
+    crossorigin="anonymous">
+</script>
+<script src="https://blog.rollbit.com/assets/built/casper.js?v=yStUkeZVBVrivfB-"></script>
+<script>
+$(document).ready(function () {
+    // Mobile Menu Trigger
+    $('.gh-burger').click(function () {
+        $('body').toggleClass('gh-head-open');
+    });
+    // FitVids - Makes video embeds responsive
+    $(".gh-content").fitVids();
+});
+</script>
+
+<style>
+.site-footer-nav a[href="https://ghost.org"] {
+  display: none;
+}
+</style>
+
+<script>
+var links = document.querySelectorAll('a');
+links.forEach((link) => {
+    var a = new RegExp('/' + window.location.host + '/');
+    if(!a.test(link.href)) {
+      	link.addEventListener('click', (event) => {
+            event.preventDefault();
+            event.stopPropagation();
+            window.open(link.href, '_blank');
+        });
+    }
+});
+</script>
+
+</body>
+</html>

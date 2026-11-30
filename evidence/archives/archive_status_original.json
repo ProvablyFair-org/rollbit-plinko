@@ -1,0 +1,42 @@
+{
+  "checked_date": "2026-11-29",
+  "sources": [
+    {
+      "source": "https://rollbit.com/providers/rollbit",
+      "status": "public_save_failed",
+      "reason": "Save Page Now reported target HTTP 451; error-page saving was disabled.",
+      "preserved": "01_current_RTP_tile",
+      "capture_date": "2026-11-27"
+    },
+    {
+      "source": "https://rollbit.com/plinko",
+      "status": "public_save_failed",
+      "reason": "Save Page Now reported target HTTP 451; error-page saving was disabled.",
+      "preserved": "02_current_game",
+      "capture_date": "2026-11-27"
+    },
+    {
+      "source": "https://blog.rollbit.com/rollbit-plinko/",
+      "status": "existing_archive_replay_observed",
+      "archive_url": "https://web.archive.org/web/20260606224419/https://blog.rollbit.com/rollbit-plinko/",
+      "requested_replay_url": "https://web.archive.org/web/20261127140513/https://blog.rollbit.com/rollbit-plinko/",
+      "note": "The requested November replay redirected to the June 6, 2026 replay. No new blog save is claimed.",
+      "preserved": "03_2022_announcement"
+    },
+    {
+      "source": "https://x.com/rollbit/status/1593855340528816128",
+      "status": "post_save_unavailable_original_image_saved",
+      "archive_url": "https://web.archive.org/web/20261129183656/https://pbs.twimg.com/media/Fh5aYLwXoAApeYX?format=jpg&name=medium",
+      "confirmation": "Save Page Now displayed Done / First Archive for the direct original image URL.",
+      "preserved": "04_2022_High_post"
+    },
+    {
+      "source": "https://x.com/rollbit/status/1618277651914924035",
+      "status": "original_video_saved_post_context_preserved_locally",
+      "archive_url": "https://web.archive.org/web/20261129183806/https://video.twimg.com/ext_tw_video/1618218906493100032/pu/vid/1282x720/lPD-cWdpfULKL71d.mp4?tag=12",
+      "confirmation": "Save Page Now displayed Done / First Archive for the direct MP4 URL.",
+      "preserved": "05_2023_video"
+    }
+  ],
+  "archiver_limitations": "Wayback reported site-wide limitations on the November 2022 X post. Archive.today redirected to archive.ph and required a security check; it was not completed. The second X post was not redundantly submitted to Wayback. Direct media archives do not replace the retained post metadata establishing authorship and publication dates."
+}

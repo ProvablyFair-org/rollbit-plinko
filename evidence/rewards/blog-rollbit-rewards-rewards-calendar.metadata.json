@@ -1,0 +1,29 @@
+{
+  "requested_url": "https://blog.rollbit.com/rollbit-rewards-rewards-calendar/",
+  "retrieved_at_utc": "2026-11-29T17:41:08.658362+00:00",
+  "status": 200,
+  "final_url": "https://blog.rollbit.com/rollbit-rewards-rewards-calendar/",
+  "headers": {
+    "Connection": "close",
+    "Content-Length": "36778",
+    "etag": "W/\"8faa-aTaEbAFJ/FIAA6JJQ4HTLXpfoyI\"",
+    "status": "200 OK",
+    "content-type": "text/html; charset=utf-8",
+    "server": "openresty",
+    "via": "1.1 varnish, 1.1 varnish, 1.1 varnish",
+    "cache-control": "public, max-age=0",
+    "Accept-Ranges": "bytes",
+    "Age": "0",
+    "Date": "Sun, 29 Nov 2026 17:41:14 GMT",
+    "X-Served-By": "cache-ams-eham8680065-AMS, cache-ams-eham8680065-AMS, cache-ams-eham8680065-AMS, cache-yul1970055-YUL",
+    "X-Cache": "MISS, MISS, MISS",
+    "X-Cache-Hits": "0, 0, 0",
+    "X-Timer": "S1795974075.626234,VS0,VE312",
+    "Vary": "Cookie, Accept-Encoding",
+    "x-request-id": "2fd60d7f-3425-4e2a-b44d-0df99e420674",
+    "Ghost-Fastly": "true;production",
+    "Alt-Svc": "clear"
+  },
+  "bytes": 36778,
+  "sha256": "76711e7281a78d5d2fa510ff2eb7e85cbed480bf29e36f5c1d423a0930ec1125"
+}

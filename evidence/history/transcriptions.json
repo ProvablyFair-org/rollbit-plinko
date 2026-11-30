@@ -1,0 +1,981 @@
+{
+  "reviewed_date_utc": "2026-11-30",
+  "method_note": "Visual transcriptions were read from the preserved images. Numerical comparison and RTP recomputation are reproducible; image reading and source authenticity remain human review steps. k notation was expanded to thousands. The 2022 literal is technical example code, not a player-facing disclosure. In the January 2023 video a few 6, 8 and 9 glyphs are blurred by compression. Each blurred value is listed under \"blurred\" with the readings its glyphs allow. Plinko tables are symmetric, so where the mirror slot is clear, its value settles the blurred one. Two mirror pairs, on Low 12 and Low 15, are blurred on both sides; those values are left empty.",
+  "records": [
+    {
+      "id": "2022-launch",
+      "source_file": "evidence/2022/launch-main-b58dbf72.js",
+      "source_sha256": "efd2292bb74e1eb508f7dc97de09c7a3328e975818f1d8714119a4f1bc72ac77",
+      "board": "8-3",
+      "multipliers": [
+        "25",
+        "6.7",
+        "1.1",
+        "0.2",
+        "0.1",
+        "0.2",
+        "1.1",
+        "6.7",
+        "25"
+      ],
+      "source_date": "2022-11-15",
+      "method": "literal in archived application bundle",
+      "literal": "[25,6.7,1.1,0.2,0.1,0.2,1.1,6.7,25]"
+    },
+    {
+      "id": "2022-december",
+      "source_file": "evidence/2022/2022-dec-main-original.js",
+      "source_sha256": "927ca5033979cbd39df84d78162edfa6ff7be522fa4300099aa11110ba3b4dba",
+      "board": "8-3",
+      "multipliers": [
+        "25",
+        "6.7",
+        "1.1",
+        "0.2",
+        "0.1",
+        "0.2",
+        "1.1",
+        "6.7",
+        "25"
+      ],
+      "source_date": "2022-12-04",
+      "method": "literal in archived application bundle",
+      "literal": "[25,6.7,1.1,0.2,0.1,0.2,1.1,6.7,25]"
+    },
+    {
+      "id": "2022-high16",
+      "source_file": "evidence/history/official-high16-20221119.jpg",
+      "source_sha256": "3f499c9c83fd1ad0a1734408d3b72b9b018d832eb6e1d43aba738bdf9f3f7c89",
+      "board": "16-3",
+      "multipliers": [
+        "530",
+        "220",
+        "52",
+        "8.5",
+        "2.7",
+        "1.3",
+        "0.4",
+        "0.2",
+        "0.1",
+        "0.2",
+        "0.4",
+        "1.3",
+        "2.7",
+        "8.5",
+        "52",
+        "220",
+        "530"
+      ],
+      "source_date": "2022-11-19",
+      "method": "manual transcription of complete visible payout strip",
+      "identification": "Inferred from the complete table; no controls visible."
+    },
+    {
+      "id": "2023-low-08",
+      "source_file": "evidence/2023-video/frames/low_08_frame_045.png",
+      "source_sha256": "b0f9364c3c79589d9256be1acb7c9691c5194cd65144272f8afaad9486b4c56c",
+      "board": "8-1",
+      "multipliers": [
+        "4.7",
+        "2.3",
+        "1.2",
+        "1",
+        "0.4",
+        "1",
+        "1.2",
+        "2.3",
+        "4.7"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 1.5
+    },
+    {
+      "id": "2023-low-09",
+      "source_file": "evidence/2023-video/frames/low_09_frame_053.png",
+      "source_sha256": "25f0f697c1e9c35743f28007e9dbf1c299bed6e0b19fdca345a1e4c026431030",
+      "board": "9-1",
+      "multipliers": [
+        "3",
+        "1.9",
+        "1.7",
+        "1.3",
+        "0.5",
+        "0.5",
+        "1.3",
+        "1.7",
+        "1.9",
+        "3"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 1.766667
+    },
+    {
+      "id": "2023-low-10",
+      "source_file": "evidence/2023-video/frames/low_10_frame_062.png",
+      "source_sha256": "6932942a6c1fb4e7ede6475921e073f496b232ce4cf43e5502bfc90a27908717",
+      "board": "10-1",
+      "multipliers": [
+        "6.5",
+        "2.9",
+        "1.5",
+        "1.3",
+        "1",
+        "0.3",
+        "1",
+        "1.3",
+        "1.5",
+        "2.9",
+        "6.5"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 2.066667
+    },
+    {
+      "id": "2023-low-11",
+      "source_file": "evidence/2023-video/frames/low_11_frame_064.png",
+      "source_sha256": "0066c77a04a5a61d9c50f46c765700225bcd5a402d4ce9a23818a8b144992861",
+      "board": "11-1",
+      "multipliers": [
+        "3.9",
+        "3.4",
+        "2.2",
+        "1.2",
+        "1",
+        "0.7",
+        "0.7",
+        "1",
+        "1.2",
+        "2.2",
+        "3.4",
+        "3.9"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 2.133333
+    },
+    {
+      "id": "2023-low-12",
+      "source_file": "evidence/2023-video/frames/low_12_frame_096.png",
+      "source_sha256": "c2990ca3b43c3454d534a4e77d061b1404b1b9e7420fb7c352cb3c5281096d72",
+      "board": "12-1",
+      "multipliers": [
+        "4.8",
+        "3",
+        "2.6",
+        null,
+        "1.3",
+        "0.6",
+        "0.6",
+        "0.6",
+        "1.3",
+        null,
+        "2.6",
+        "3",
+        "4.8"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 3.2,
+      "blurred": [
+        {
+          "slot": 3,
+          "reads_as": [
+            "1.8",
+            "1.9"
+          ],
+          "resolved_by_mirror_slot": null
+        },
+        {
+          "slot": 9,
+          "reads_as": [
+            "1.8",
+            "1.9"
+          ],
+          "resolved_by_mirror_slot": null
+        },
+        {
+          "slot": 10,
+          "reads_as": [
+            "2.6",
+            "2.8"
+          ],
+          "resolved_by_mirror_slot": 2
+        }
+      ]
+    },
+    {
+      "id": "2023-low-13",
+      "source_file": "evidence/2023-video/frames/low_13_frame_066.png",
+      "source_sha256": "6fb59d2648720f5f1391ba1fe7160eb79709e8cae308e1bd84c33440e9c1311b",
+      "board": "13-1",
+      "multipliers": [
+        "6",
+        "2.8",
+        "2.3",
+        "2.1",
+        "2",
+        "1",
+        "0.3",
+        "0.3",
+        "1",
+        "2",
+        "2.1",
+        "2.3",
+        "2.8",
+        "6"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 2.2,
+      "blurred": [
+        {
+          "slot": 13,
+          "reads_as": [
+            "6",
+            "8"
+          ],
+          "resolved_by_mirror_slot": 0
+        }
+      ]
+    },
+    {
+      "id": "2023-low-14",
+      "source_file": "evidence/2023-video/frames/low_14_frame_067.png",
+      "source_sha256": "635e831d4b31d155da48cdab2162cc546bb666dac2fde53ad7245de7b9043056",
+      "board": "14-1",
+      "multipliers": [
+        "3.7",
+        "2.9",
+        "2.2",
+        "1.8",
+        "1.5",
+        "1.2",
+        "0.7",
+        "0.7",
+        "0.7",
+        "1.2",
+        "1.5",
+        "1.8",
+        "2.2",
+        "2.9",
+        "3.7"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 2.233333
+    },
+    {
+      "id": "2023-low-15",
+      "source_file": "evidence/2023-video/frames/low_15_frame_094.png",
+      "source_sha256": "002cd404316b4452678401518fcf0dbcc50291ca77e4b8406dd1d27f951ef643",
+      "board": "15-1",
+      "multipliers": [
+        "5",
+        "3.5",
+        "2.4",
+        "1.8",
+        "1.8",
+        "1.8",
+        null,
+        "0.5",
+        "0.5",
+        null,
+        "1.8",
+        "1.8",
+        "1.8",
+        "2.4",
+        "3.5",
+        "5"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 3.133333,
+      "blurred": [
+        {
+          "slot": 6,
+          "reads_as": [
+            "0.6",
+            "0.8"
+          ],
+          "resolved_by_mirror_slot": null
+        },
+        {
+          "slot": 9,
+          "reads_as": [
+            "0.6",
+            "0.8"
+          ],
+          "resolved_by_mirror_slot": null
+        }
+      ]
+    },
+    {
+      "id": "2023-low-16",
+      "source_file": "evidence/2023-video/frames/low_16_frame_069.png",
+      "source_sha256": "7af44957045893b0cc587e10ff91d74bab306ee3d0d5cb18f4c39ab1e1f0a798",
+      "board": "16-1",
+      "multipliers": [
+        "7.2",
+        "4.1",
+        "2.8",
+        "2.1",
+        "2",
+        "1.5",
+        "1.4",
+        "0.6",
+        "0.4",
+        "0.6",
+        "1.4",
+        "1.5",
+        "2",
+        "2.1",
+        "2.8",
+        "4.1",
+        "7.2"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 2.3
+    },
+    {
+      "id": "2023-medium-08",
+      "source_file": "evidence/2023-video/frames/medium_08_frame_165.png",
+      "source_sha256": "9ff97fc37b1e7c6b3facb694dcc4698085ea49270db6607cea31e2ea734c7699",
+      "board": "8-2",
+      "multipliers": [
+        "12",
+        "2.8",
+        "1.8",
+        "0.6",
+        "0.2",
+        "0.6",
+        "1.8",
+        "2.8",
+        "12"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 5.5
+    },
+    {
+      "id": "2023-medium-09",
+      "source_file": "evidence/2023-video/frames/medium_09_frame_177.png",
+      "source_sha256": "7eda364a4a2d124251586dba616d5b0105cbec42ee7807b5cd3278ba453635f1",
+      "board": "9-2",
+      "multipliers": [
+        "14",
+        "4.3",
+        "2.7",
+        "0.6",
+        "0.4",
+        "0.4",
+        "0.6",
+        "2.7",
+        "4.3",
+        "14"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 5.9
+    },
+    {
+      "id": "2023-medium-10",
+      "source_file": "evidence/2023-video/frames/medium_10_frame_178.png",
+      "source_sha256": "d89aaefdac092f461e490110488c44bf700d127fb23fda73525d9e205c8f131e",
+      "board": "10-2",
+      "multipliers": [
+        "23",
+        "4.7",
+        "1.9",
+        "1.1",
+        "0.9",
+        "0.2",
+        "0.9",
+        "1.1",
+        "1.9",
+        "4.7",
+        "23"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 5.933333,
+      "blurred": [
+        {
+          "slot": 2,
+          "reads_as": [
+            "1.8",
+            "1.9"
+          ],
+          "resolved_by_mirror_slot": 8
+        },
+        {
+          "slot": 4,
+          "reads_as": [
+            "0.8",
+            "0.9"
+          ],
+          "resolved_by_mirror_slot": 6
+        }
+      ]
+    },
+    {
+      "id": "2023-medium-11",
+      "source_file": "evidence/2023-video/frames/medium_11_frame_180.png",
+      "source_sha256": "207db7ca902afb00fb024d0244e724cf575294e568d1429bc5424ad1f60e67c7",
+      "board": "11-2",
+      "multipliers": [
+        "15",
+        "7.5",
+        "2.5",
+        "2.1",
+        "1",
+        "0.2",
+        "0.2",
+        "1",
+        "2.1",
+        "2.5",
+        "7.5",
+        "15"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 6.0
+    },
+    {
+      "id": "2023-medium-12",
+      "source_file": "evidence/2023-video/frames/medium_12_frame_210.png",
+      "source_sha256": "542cd72e539b6eb00954d06863249dddf334baab1a770735d2ba70b4a87df84c",
+      "board": "12-2",
+      "multipliers": [
+        "21",
+        "11",
+        "4.2",
+        "2.8",
+        "0.7",
+        "0.6",
+        "0.3",
+        "0.6",
+        "0.7",
+        "2.8",
+        "4.2",
+        "11",
+        "21"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 7.0
+    },
+    {
+      "id": "2023-medium-13",
+      "source_file": "evidence/2023-video/frames/medium_13_frame_181.png",
+      "source_sha256": "c88fc9b721ce64eddaea137075c9248e99d414b0a92a76cc913a2a54334de9b4",
+      "board": "13-2",
+      "multipliers": [
+        "27",
+        "17",
+        "5.4",
+        "2.5",
+        "1.4",
+        "1",
+        "0.2",
+        "0.2",
+        "1",
+        "1.4",
+        "2.5",
+        "5.4",
+        "17",
+        "27"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 6.033333
+    },
+    {
+      "id": "2023-medium-14",
+      "source_file": "evidence/2023-video/frames/medium_14_frame_209.png",
+      "source_sha256": "170ed53ec370b579322460c5850a0f6aeb1d4d0dbf4f01e69b84b3b361f3e867",
+      "board": "14-2",
+      "multipliers": [
+        "36",
+        "20",
+        "7.9",
+        "2.6",
+        "2.1",
+        "1.2",
+        "0.4",
+        "0.2",
+        "0.4",
+        "1.2",
+        "2.1",
+        "2.6",
+        "7.9",
+        "20",
+        "36"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 6.966667,
+      "blurred": [
+        {
+          "slot": 12,
+          "reads_as": [
+            "7.8",
+            "7.9"
+          ],
+          "resolved_by_mirror_slot": 2
+        },
+        {
+          "slot": 14,
+          "reads_as": [
+            "36",
+            "38"
+          ],
+          "resolved_by_mirror_slot": 0
+        }
+      ]
+    },
+    {
+      "id": "2023-medium-15",
+      "source_file": "evidence/2023-video/frames/medium_15_frame_183.png",
+      "source_sha256": "436e2000cb822be42477d9f446d2a4c63125121c37d559da8a8a30b4be4284b3",
+      "board": "15-2",
+      "multipliers": [
+        "43",
+        "32",
+        "10",
+        "3.3",
+        "2.7",
+        "2",
+        "0.4",
+        "0.2",
+        "0.2",
+        "0.4",
+        "2",
+        "2.7",
+        "3.3",
+        "10",
+        "32",
+        "43"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 6.1
+    },
+    {
+      "id": "2023-medium-16",
+      "source_file": "evidence/2023-video/frames/medium_16_frame_186.png",
+      "source_sha256": "17d01caab90d725976fc65da5a55b90a61206e33dbf3e5d8b79df49646f83c75",
+      "board": "16-2",
+      "multipliers": [
+        "81",
+        "34",
+        "13",
+        "4.7",
+        "2.4",
+        "2.3",
+        "1.1",
+        "0.3",
+        "0.1",
+        "0.3",
+        "1.1",
+        "2.3",
+        "2.4",
+        "4.7",
+        "13",
+        "34",
+        "81"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 6.2
+    },
+    {
+      "id": "2023-high-08",
+      "source_file": "evidence/2023-video/frames/high_08_frame_285.png",
+      "source_sha256": "c490891ce91353538e76d6170a1e87e96c95d1eb88a3099ee779ee58f080f475",
+      "board": "8-3",
+      "multipliers": [
+        "25",
+        "6.7",
+        "1.1",
+        "0.2",
+        "0.1",
+        "0.2",
+        "1.1",
+        "6.7",
+        "25"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 9.5
+    },
+    {
+      "id": "2023-high-09",
+      "source_file": "evidence/2023-video/frames/high_09_frame_295.png",
+      "source_sha256": "e31332ba5627a272fbb4f7132433a7ae04ca8a9e04e9102569a6d3f8884385af",
+      "board": "9-3",
+      "multipliers": [
+        "45",
+        "5.5",
+        "1.7",
+        "0.8",
+        "0.2",
+        "0.2",
+        "0.8",
+        "1.7",
+        "5.5",
+        "45"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 9.833333
+    },
+    {
+      "id": "2023-high-10",
+      "source_file": "evidence/2023-video/frames/high_10_frame_298.png",
+      "source_sha256": "0ce700a11a28b5719f2d03e5dd12d6ad3125e57510b061afbd30d957fd34f863",
+      "board": "10-3",
+      "multipliers": [
+        "59",
+        "19",
+        "1.5",
+        "0.7",
+        "0.4",
+        "0.1",
+        "0.4",
+        "0.7",
+        "1.5",
+        "19",
+        "59"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 9.933333
+    },
+    {
+      "id": "2023-high-11",
+      "source_file": "evidence/2023-video/frames/high_11_frame_300.png",
+      "source_sha256": "b68cfe6973c2a6fbc345ab7fc03474e3e32728a7a5e1e414f3607f0add39eaad",
+      "board": "11-3",
+      "multipliers": [
+        "110",
+        "22",
+        "3.3",
+        "0.9",
+        "0.8",
+        "0.1",
+        "0.1",
+        "0.8",
+        "0.9",
+        "3.3",
+        "22",
+        "110"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 10.0,
+      "blurred": [
+        {
+          "slot": 3,
+          "reads_as": [
+            "0.8",
+            "0.9"
+          ],
+          "resolved_by_mirror_slot": 8
+        }
+      ]
+    },
+    {
+      "id": "2023-high-12",
+      "source_file": "evidence/2023-video/frames/high_12_frame_302.png",
+      "source_sha256": "26c55dd5f02b89f32231ac8633f3cd25a28d5fffbe4c21843bf40be87a52fc06",
+      "board": "12-3",
+      "multipliers": [
+        "170",
+        "29",
+        "2.6",
+        "2",
+        "1",
+        "0.4",
+        "0.1",
+        "0.4",
+        "1",
+        "2",
+        "2.6",
+        "29",
+        "170"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 10.066667,
+      "blurred": [
+        {
+          "slot": 1,
+          "reads_as": [
+            "28",
+            "29"
+          ],
+          "resolved_by_mirror_slot": 11
+        }
+      ]
+    },
+    {
+      "id": "2023-high-13",
+      "source_file": "evidence/2023-video/frames/high_13_frame_303.png",
+      "source_sha256": "02bb5eaa5e33885e26883e22c794b9b68a00df1793b8808c564c568f27ec094a",
+      "board": "13-3",
+      "multipliers": [
+        "280",
+        "32",
+        "8.1",
+        "2",
+        "1.7",
+        "0.4",
+        "0.2",
+        "0.2",
+        "0.4",
+        "1.7",
+        "2",
+        "8.1",
+        "32",
+        "280"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 10.1,
+      "blurred": [
+        {
+          "slot": 11,
+          "reads_as": [
+            "6.1",
+            "8.1"
+          ],
+          "resolved_by_mirror_slot": 2
+        }
+      ]
+    },
+    {
+      "id": "2023-high-14",
+      "source_file": "evidence/2023-video/frames/high_14_frame_304.png",
+      "source_sha256": "fbac464227254aef6cc76cccf4c88c493f490ddd3d7b243ab38a6317c892bb15",
+      "board": "14-3",
+      "multipliers": [
+        "380",
+        "67",
+        "22",
+        "5.1",
+        "0.6",
+        "0.4",
+        "0.4",
+        "0.1",
+        "0.4",
+        "0.4",
+        "0.6",
+        "5.1",
+        "22",
+        "67",
+        "380"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 10.133333,
+      "blurred": [
+        {
+          "slot": 10,
+          "reads_as": [
+            "0.6",
+            "0.8"
+          ],
+          "resolved_by_mirror_slot": 4
+        }
+      ]
+    },
+    {
+      "id": "2023-high-15",
+      "source_file": "evidence/2023-video/frames/high_15_frame_324.png",
+      "source_sha256": "ca7bde1a9eb3b11587d2942636a979a2f4644ba446115fb511013928541dc5b2",
+      "board": "15-3",
+      "multipliers": [
+        "220",
+        "180",
+        "22",
+        "5.1",
+        "1.9",
+        "1.2",
+        "0.3",
+        "0.1",
+        "0.1",
+        "0.3",
+        "1.2",
+        "1.9",
+        "5.1",
+        "22",
+        "180",
+        "220"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 10.8
+    },
+    {
+      "id": "2023-high-16",
+      "source_file": "evidence/2023-video/frames/high_16_frame_309.png",
+      "source_sha256": "47125855155a03a3f1e084222a01bcd2f52e4bcfc4332bc90db7a4c5fc11c0bf",
+      "board": "16-3",
+      "multipliers": [
+        "530",
+        "220",
+        "52",
+        "8.5",
+        "2.7",
+        "1.3",
+        "0.4",
+        "0.2",
+        "0.1",
+        "0.2",
+        "0.4",
+        "1.3",
+        "2.7",
+        "8.5",
+        "52",
+        "220",
+        "530"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 10.3
+    },
+    {
+      "id": "2023-degen",
+      "source_file": "evidence/2023-video/frames/degen_12_frame_381.png",
+      "source_sha256": "b5e94dd557425adefa1a9a8b574309a6dbbe09fa790d8d467b5e5d06d4ab85a8",
+      "board": "Degen",
+      "multipliers": [
+        "1000",
+        "48",
+        "1.2",
+        "0.3",
+        "0.2",
+        "0.1",
+        "0.1",
+        "0.1",
+        "0.2",
+        "0.3",
+        "1.2",
+        "48",
+        "1000"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 12.7
+    },
+    {
+      "id": "2023-extra-degen",
+      "source_file": "evidence/2023-video/frames/extra-degen_14_frame_405.png",
+      "source_sha256": "38c305329aecf28bd96caee51bca2135aa40cc0c2044b58c666351c418431fb2",
+      "board": "Extra Degen",
+      "multipliers": [
+        "3333",
+        "230",
+        "0.9",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.1",
+        "0.1",
+        "0.1",
+        "0.2",
+        "0.2",
+        "0.2",
+        "0.9",
+        "230",
+        "3333"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 13.5
+    },
+    {
+      "id": "2023-total-degen",
+      "source_file": "evidence/2023-video/frames/total-degen_16_frame_435.png",
+      "source_sha256": "8b5dc1ddf14cd13545ed37f0d658f4d59bba1aec9d7e949eb6c968033d6e146e",
+      "board": "Total Degen",
+      "multipliers": [
+        "10000",
+        "210",
+        "21",
+        "4.7",
+        "1.9",
+        "0.8",
+        "0.3",
+        "0.2",
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.8",
+        "1.9",
+        "4.7",
+        "21",
+        "210",
+        "10000"
+      ],
+      "source_date": "2023-01-25",
+      "method": "manual transcription of complete visible payout strip",
+      "video_timestamp_seconds": 14.5
+    },
+    {
+      "id": "2024-total-degen",
+      "source_file": "evidence/history/official-total16-20240716-view.jpg",
+      "source_sha256": "f7c43ea0d5fd9d00829b32d304885662b835b38fbbcd0f7c5a8ba1cc69a0bd0e",
+      "board": "Total Degen",
+      "multipliers": [
+        "10000",
+        "210",
+        "21",
+        "4.7",
+        "1.9",
+        "0.8",
+        "0.3",
+        "0.2",
+        "0.1",
+        "0.2",
+        "0.3",
+        "0.8",
+        "1.9",
+        "4.7",
+        "21",
+        "210",
+        "10000"
+      ],
+      "source_date": "2024-07-16",
+      "method": "manual transcription of complete visible payout strip",
+      "identification": "Inferred from the complete table; no controls visible."
+    },
+    {
+      "id": "2024-degen",
+      "source_file": "evidence/history/official-degen12-20241130.jpg",
+      "source_sha256": "f669e73b4e55a0cbf52be0efdd013ea2a49d7d5d32be2e9c2ba6e2456287565a",
+      "board": "Degen",
+      "multipliers": [
+        "1000",
+        "48",
+        "1.2",
+        "0.3",
+        "0.2",
+        "0.1",
+        "0.1",
+        "0.1",
+        "0.2",
+        "0.3",
+        "1.2",
+        "48",
+        "1000"
+      ],
+      "source_date": "2024-11-30",
+      "method": "manual transcription of complete visible payout strip"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"capture_row_i":0,"t_utc":"2026-11-27T13:28:57.389Z","t_ms":1795786137389,"t_done_ms":1795786137749,"method":"GET","url":"https://rollbit.com/public/games/pf/publickey","status":200,"request_body":null,"response_text":"03c41192ba26b7efafa9c69c941f759690d4fd46761c8424edbad1d5fc2c5c0947"}
+{"capture_row_i":6961,"t_utc":"2026-11-27T15:09:00.237Z","t_ms":1795792140237,"t_done_ms":1795792140601,"method":"GET","url":"https://rollbit.com/public/games/pf/publickey","status":200,"request_body":null,"response_text":"03c41192ba26b7efafa9c69c941f759690d4fd46761c8424edbad1d5fc2c5c0947"}

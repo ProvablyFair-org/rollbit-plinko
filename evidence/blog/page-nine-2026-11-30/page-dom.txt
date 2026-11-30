@@ -1,0 +1,472 @@
+- banner:
+  - navigation:
+    - link "Rollbit Blog":
+      - /url: https://blog.rollbit.com
+      - img "Rollbit Blog"
+    - list:
+      - link "Home":
+        - /url: https://blog.rollbit.com/
+      - link "Promotions":
+        - /url: https://blog.rollbit.com/tag/promotions/
+      - link "Go to Rollbit.com":
+        - /url: https://rollbit.com/
+    - link "Twitter":
+      - /url: https://x.com/rollbit
+    - link "Subscribe":
+      - /url: "#/portal"
+- main:
+  - heading "Rollbit Blog" [level=1]:
+    - img "Rollbit Blog"
+  - paragraph: Exciting new updates from the team at Rollbit
+  - main:
+    - article:
+      - link "RLB Migration to ETH 💱":
+        - /url: /rlb-eth-migration/
+        - img "RLB Migration to ETH 💱"
+      - link "RLB Migration to ETH 💱 $RLB (Rollbit Coin) has migrated to Ethereum (ETH), find out more below. ⚠️SOL RLB will no longer be supported from 1st May, 2024 Introduction Migrating RLB to Ethereum has long been the most requested upgrade we make to RLB. We felt that being on Solana restricted RLB's growth":
+        - /url: /rlb-eth-migration/
+        - heading "RLB Migration to ETH 💱" [level=2]
+        - paragraph: $RLB (Rollbit Coin) has migrated to Ethereum (ETH), find out more below. ⚠️SOL RLB will no longer be supported from 1st May, 2024 Introduction Migrating RLB to Ethereum has long been the most requested upgrade we make to RLB. We felt that being on Solana restricted RLB's growth
+      - list:
+        - link "Razer":
+          - /url: /author/razer/
+          - img "Razer"
+      - link "Razer":
+        - /url: /author/razer/
+      - time: Jun 28, 2023
+      - generic: •
+      - text: 4 min read
+    - article:
+      - link "NBA & Stanley Cup finals - $2000 & Sports Rollbot raffle!":
+        - /url: /nba-stanley-cup-finals-2000-ice-hockey-sports-rollbot-raffle/
+        - img "NBA & Stanley Cup finals - $2000 & Sports Rollbot raffle!"
+      - link "NBA & Stanley Cup finals - $2000 & Sports Rollbot raffle! The NBA and Stanley Cup draw to a close soon with the finals beginning on June second. Place bets on the finals to be entered into a raffle to win the prizes!":
+        - /url: /nba-stanley-cup-finals-2000-ice-hockey-sports-rollbot-raffle/
+        - heading "NBA & Stanley Cup finals - $2000 & Sports Rollbot raffle!" [level=2]
+        - paragraph: The NBA and Stanley Cup draw to a close soon with the finals beginning on June second. Place bets on the finals to be entered into a raffle to win the prizes!
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: May 30, 2023
+      - generic: •
+      - text: 1 min read
+    - article:
+      - 'link "Starlight Princess: Deep Dive (How to max win!)👸"':
+        - /url: /starlight-princess-deep-dive/
+        - 'img "Starlight Princess: Deep Dive (How to max win!)👸"'
+      - 'link "Starlight Princess: Deep Dive (How to max win!)👸 Experience the magical world of Pragmatic Play''s Starlight Princess slot! This enchanting game transports players high above the clouds to a world of excitement, with the Starlight Princess at the centre of it all. Pragmatic Play has included their lucrative pays anywhere mechanic, where any 8 or more"':
+        - /url: /starlight-princess-deep-dive/
+        - 'heading "Starlight Princess: Deep Dive (How to max win!)👸" [level=2]'
+        - paragraph: Experience the magical world of Pragmatic Play's Starlight Princess slot! This enchanting game transports players high above the clouds to a world of excitement, with the Starlight Princess at the centre of it all. Pragmatic Play has included their lucrative pays anywhere mechanic, where any 8 or more
+      - list:
+        - link "Pacho":
+          - /url: /author/pacho/
+          - img "Pacho"
+      - link "Pacho":
+        - /url: /author/pacho/
+      - time: May 20, 2023
+      - generic: •
+      - text: 3 min read
+    - article:
+      - link "A guide to Bonus Battles":
+        - /url: /bonus-battles/
+        - img "A guide to Bonus Battles"
+      - 'link "A guide to Bonus Battles Bonus Battles: Bonus Battles are one of Rollbit''s most loved features. Allowing up to 1000 users to complete a Bonus Buy against each other, with the person who''s bonus pays the most receiving everything, and the other participants not receiving anything. Eligible Games: Bonus Battles are"':
+        - /url: /bonus-battles/
+        - heading "A guide to Bonus Battles" [level=2]
+        - paragraph: "Bonus Battles: Bonus Battles are one of Rollbit's most loved features. Allowing up to 1000 users to complete a Bonus Buy against each other, with the person who's bonus pays the most receiving everything, and the other participants not receiving anything. Eligible Games: Bonus Battles are"
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: May 4, 2023
+      - generic: •
+      - text: 4 min read
+    - article:
+      - link "Retro Tapes Explained! (How to max win?)🎶":
+        - /url: /retro-tapes-explained-how-to-max-win/
+        - img "Retro Tapes Explained! (How to max win?)🎶"
+      - link "Retro Tapes Explained! (How to max win?)🎶 Push Gaming’s Retro Tapes definitely brings the groove to gambling. In what could be your new favorite slot, the cassettes are sure to be wild in this one! With its nostalgia inducing retro design and a 10000x max win it’s a game with huge potential! The most viral":
+        - /url: /retro-tapes-explained-how-to-max-win/
+        - heading "Retro Tapes Explained! (How to max win?)🎶" [level=2]
+        - paragraph: Push Gaming’s Retro Tapes definitely brings the groove to gambling. In what could be your new favorite slot, the cassettes are sure to be wild in this one! With its nostalgia inducing retro design and a 10000x max win it’s a game with huge potential! The most viral
+      - list:
+        - link "Rollbit":
+          - /url: /author/rollbit/
+          - img "Rollbit"
+      - link "Rollbit":
+        - /url: /author/rollbit/
+      - time: Apr 13, 2023
+      - generic: •
+      - text: 2 min read
+    - article:
+      - 'link "Muertos Multiplier Megaways: Deep Dive (How to max win!)🌮"':
+        - /url: /muertos-multiplier-megaways-deep-dive/
+        - 'img "Muertos Multiplier Megaways: Deep Dive (How to max win!)🌮"'
+      - 'link "Games Muertos Multiplier Megaways: Deep Dive (How to max win!)🌮 Pragmatic Play''s Muertos Multiplier Megaways slot, released October 13th 2022, takes the chilli heat of the Chilli Heat Megaways to the next level. With a Mexican-themed design and up to 10000x Max Win, Muertos Multiplier Megaways is sure to satisfy every player''s craving for a"':
+        - /url: /muertos-multiplier-megaways-deep-dive/
+        - generic: Games
+        - 'heading "Muertos Multiplier Megaways: Deep Dive (How to max win!)🌮" [level=2]'
+        - paragraph: Pragmatic Play's Muertos Multiplier Megaways slot, released October 13th 2022, takes the chilli heat of the Chilli Heat Megaways to the next level. With a Mexican-themed design and up to 10000x Max Win, Muertos Multiplier Megaways is sure to satisfy every player's craving for a
+      - list:
+        - link "Pacho":
+          - /url: /author/pacho/
+          - img "Pacho"
+      - link "Pacho":
+        - /url: /author/pacho/
+      - time: Feb 3, 2023
+      - generic: •
+      - text: 3 min read
+    - article:
+      - 'link "NFT Loans: Get the highest LTV and 0% fees on Rollbit 💸"':
+        - /url: /nft-loans/
+        - 'img "NFT Loans: Get the highest LTV and 0% fees on Rollbit 💸"'
+      - 'link "NFT Loans: Get the highest LTV and 0% fees on Rollbit 💸 Rollbit has recently overhauled their NFT Loans product. We now offer the most competitive borrowing rates for popular, blue-chip NFT collections. Rollbit offers collateralised NFT (non-fungible token) loans. This allows NFT holders to borrow cash against NFTs they hold. By default, every user can borrow up to $100,"':
+        - /url: /nft-loans/
+        - 'heading "NFT Loans: Get the highest LTV and 0% fees on Rollbit 💸" [level=2]'
+        - paragraph: Rollbit has recently overhauled their NFT Loans product. We now offer the most competitive borrowing rates for popular, blue-chip NFT collections. Rollbit offers collateralised NFT (non-fungible token) loans. This allows NFT holders to borrow cash against NFTs they hold. By default, every user can borrow up to $100,
+      - list:
+        - link "Razer":
+          - /url: /author/razer/
+          - img "Razer"
+      - link "Razer":
+        - /url: /author/razer/
+      - time: Jan 15, 2023
+      - generic: •
+      - text: 4 min read
+    - article:
+      - link "Road to Super Bowl LVII Raffle 🏈":
+        - /url: /road-to-superbowl-lvii-raffle/
+        - img "Road to Super Bowl LVII Raffle 🏈"
+      - link "Road to Super Bowl LVII Raffle 🏈 Each bet slip with a stake over $5 containing an NFL Playoff game will be allocated a number and 10 winners will be drawn after the conclusion of the Super Bowl. Each of the 10 winners will receive $100 in CASH and $100 in free sports bets!":
+        - /url: /road-to-superbowl-lvii-raffle/
+        - heading "Road to Super Bowl LVII Raffle 🏈" [level=2]
+        - paragraph: Each bet slip with a stake over $5 containing an NFL Playoff game will be allocated a number and 10 winners will be drawn after the conclusion of the Super Bowl. Each of the 10 winners will receive $100 in CASH and $100 in free sports bets!
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Jan 14, 2023
+      - generic: •
+      - text: 1 min read
+    - article:
+      - 'link "2023 Rollbit Rewards Update: Rewards Calendar 👑"':
+        - /url: /rollbit-rewards-rewards-calendar/
+        - 'img "2023 Rollbit Rewards Update: Rewards Calendar 👑"'
+      - 'link "2023 Rollbit Rewards Update: Rewards Calendar 👑 Happy New Year! 2022 was a massive year for us at Rollbit, and we are looking forward to what we can achieve this year! ‌‌Rewards Calendar Rollbit''s latest rewards iteration includes a Rewards Calendar where rewards will be split up and can be claimed over a period of"':
+        - /url: /rollbit-rewards-rewards-calendar/
+        - 'heading "2023 Rollbit Rewards Update: Rewards Calendar 👑" [level=2]'
+        - paragraph: Happy New Year! 2022 was a massive year for us at Rollbit, and we are looking forward to what we can achieve this year! ‌‌Rewards Calendar Rollbit's latest rewards iteration includes a Rewards Calendar where rewards will be split up and can be claimed over a period of
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: Jan 13, 2023
+      - generic: •
+      - text: 5 min read
+    - article:
+      - 'link "Pizza! Pizza? Pizza!: Deep Dive (How to max win!) 🍕"':
+        - /url: /pizza-pizza-pizza-deep-dive/
+        - 'img "Pizza! Pizza? Pizza!: Deep Dive (How to max win!) 🍕"'
+      - 'link "Games Pizza! Pizza? Pizza!: Deep Dive (How to max win!) 🍕 Pizza! Pizza? Pizza! [https://rollbit.com/game/pragmaticexternal:PIZZAPIZZAPIZZA] is a new casino slot from Reel Kingdom that will take you on a tantalising journey to a pizzeria. This game has a new, unique reel design that allows you to spin the reels on a slice of pizza and collect"':
+        - /url: /pizza-pizza-pizza-deep-dive/
+        - generic: Games
+        - 'heading "Pizza! Pizza? Pizza!: Deep Dive (How to max win!) 🍕" [level=2]'
+        - paragraph: Pizza! Pizza? Pizza! [https://rollbit.com/game/pragmaticexternal:PIZZAPIZZAPIZZA] is a new casino slot from Reel Kingdom that will take you on a tantalising journey to a pizzeria. This game has a new, unique reel design that allows you to spin the reels on a slice of pizza and collect
+      - list:
+        - link "Pacho":
+          - /url: /author/pacho/
+          - img "Pacho"
+      - link "Pacho":
+        - /url: /author/pacho/
+      - time: Jan 11, 2023
+      - generic: •
+      - text: 3 min read
+    - article:
+      - link "关于RLB赋能的详细":
+        - /url: /rlb-utility-guide-chinese/
+        - img "关于RLB赋能的详细"
+      - link "关于RLB赋能的详细 在这篇文章中,我们将深入探讨RLB所提供的所有实用功能, 从燃烧和回购到RLB返水机制！ 最新进展 Rollbit 最近发布至今为止最大更新,如今已经过去了30天,让我为您提供一切关于全新的 RLB币 “燃烧和回购机制” 功能以及其他新的 RLB 实用功能(包括彩票，Rollbots 和 Sportsbots) 的详细解释. 燃烧和回购机制 燃烧和回购机制于2023年8月8日开始. 到目前为止,Rollbot已经从Degen EXchange 购买了33,688,709 RLB (总金额为$5,538,265.59). 在链上燃烧了其中的90%, 剩下的10%分配给了Rollbot的持有者. Rollbit 每小时将会在各个方面的收入进行回购和燃烧, 其中包括来自赌场的10%, 体育博彩的20%, 以及Crypto Future 的30%. 🔥燃烧RLB意味着RLB将永远从区块连中移除！ 随着更新而来的是一个新的RLB页面, 其中提供了Rollbit各个方面的收入详情以及有关RLB的其他一些关键信息. 这些是Rollbit 收入, 而不是利润. Rollbot每小时":
+        - /url: /rlb-utility-guide-chinese/
+        - heading "关于RLB赋能的详细" [level=2]
+        - paragraph: 在这篇文章中,我们将深入探讨RLB所提供的所有实用功能, 从燃烧和回购到RLB返水机制！ 最新进展 Rollbit 最近发布至今为止最大更新,如今已经过去了30天,让我为您提供一切关于全新的 RLB币 “燃烧和回购机制” 功能以及其他新的 RLB 实用功能(包括彩票，Rollbots 和 Sportsbots) 的详细解释. 燃烧和回购机制 燃烧和回购机制于2023年8月8日开始. 到目前为止,Rollbot已经从Degen EXchange 购买了33,688,709 RLB (总金额为$5,538,265.59). 在链上燃烧了其中的90%, 剩下的10%分配给了Rollbot的持有者. Rollbit 每小时将会在各个方面的收入进行回购和燃烧, 其中包括来自赌场的10%, 体育博彩的20%, 以及Crypto Future 的30%. 🔥燃烧RLB意味着RLB将永远从区块连中移除！ 随着更新而来的是一个新的RLB页面, 其中提供了Rollbit各个方面的收入详情以及有关RLB的其他一些关键信息. 这些是Rollbit 收入, 而不是利润. Rollbot每小时
+      - list:
+        - link "KennyL":
+          - /url: /author/kennyl/
+          - img "KennyL"
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "KennyL":
+        - /url: /author/kennyl/
+      - text: ","
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Jan 1, 2023
+      - generic: •
+      - text: 8 min read
+    - article:
+      - link "美国橄榄球联盟超级碗抽奖活动 🏈":
+        - /url: /mei-guo-gan-lan-qiu-lian-meng-chao-ji-wan/
+        - img "美国橄榄球联盟超级碗抽奖活动 🏈"
+      - link "美国橄榄球联盟超级碗抽奖活动 🏈 每张投注单, 如果投注额超过$5, 并包含一个NFL季后赛市场, 您将自动被分配一个抽奖号码(抽奖券). 并在橄榄球联盟超级碗结束后, 将抽取20名幸运者. 每位幸运者将获得$100现金和$150的免费体育投注！ 橄榄球联盟超级碗抽奖活动 每张投注单, 如果投注额超过$5, 包括NFL季后赛在内, 直到第LVIII届超级碗, 都将赢得1张抽奖券, 使您有机会赢取$5000奖金的一部分！ 🏈点击这链接并开始下注橄榄球联🏈 查看超级碗LVIII届赢家的赔率, 并在Rollbit上下注！ 条款与条件 * 最低投注额为$5 * 任何已取消或作废的投注均不符合参与活动资格 * Rollbit账户必须具有已验证的电子邮件地址 * Rollbit保留在支付奖品之前对用户进行KYC的权利 * 仅在13-01-23至超级碗结束之前投注的才能获得抽奖券 * 将抽取20名获胜者, 如果一个账户不符合条件, 该账户将会作废并将重新抽取新获胜者 * 每个抽奖券ID只有一次参赛资格":
+        - /url: /mei-guo-gan-lan-qiu-lian-meng-chao-ji-wan/
+        - heading "美国橄榄球联盟超级碗抽奖活动 🏈" [level=2]
+        - paragraph: 每张投注单, 如果投注额超过$5, 并包含一个NFL季后赛市场, 您将自动被分配一个抽奖号码(抽奖券). 并在橄榄球联盟超级碗结束后, 将抽取20名幸运者. 每位幸运者将获得$100现金和$150的免费体育投注！ 橄榄球联盟超级碗抽奖活动 每张投注单, 如果投注额超过$5, 包括NFL季后赛在内, 直到第LVIII届超级碗, 都将赢得1张抽奖券, 使您有机会赢取$5000奖金的一部分！ 🏈点击这链接并开始下注橄榄球联🏈 查看超级碗LVIII届赢家的赔率, 并在Rollbit上下注！ 条款与条件 * 最低投注额为$5 * 任何已取消或作废的投注均不符合参与活动资格 * Rollbit账户必须具有已验证的电子邮件地址 * Rollbit保留在支付奖品之前对用户进行KYC的权利 * 仅在13-01-23至超级碗结束之前投注的才能获得抽奖券 * 将抽取20名获胜者, 如果一个账户不符合条件, 该账户将会作废并将重新抽取新获胜者 * 每个抽奖券ID只有一次参赛资格
+      - list:
+        - link "KennyL":
+          - /url: /author/kennyl/
+          - img "KennyL"
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "KennyL":
+        - /url: /author/kennyl/
+      - text: ","
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Jan 1, 2023
+      - generic: •
+      - text: 2 min read
+    - article:
+      - 'link "Gates of Olympus: Deep Dive (How to max win!)⚡"':
+        - /url: /gates-of-olympus-deep-dive-how-to-max-win/
+        - 'img "Gates of Olympus: Deep Dive (How to max win!)⚡"'
+      - 'link "Games Gates of Olympus: Deep Dive (How to max win!)⚡ Gates of Olympus [https://rollbit.com/game/pragmaticexternal:GatesOfOlympus1] released 25th February 2021 by Pragmatic Play remains to be one of the most popular slots with players to date! Gates of Olympus set in Ancient Greece featuring the God of the Sky - Zeus, sets the tone for an exciting, action-"':
+        - /url: /gates-of-olympus-deep-dive-how-to-max-win/
+        - generic: Games
+        - 'heading "Gates of Olympus: Deep Dive (How to max win!)⚡" [level=2]'
+        - paragraph: Gates of Olympus [https://rollbit.com/game/pragmaticexternal:GatesOfOlympus1] released 25th February 2021 by Pragmatic Play remains to be one of the most popular slots with players to date! Gates of Olympus set in Ancient Greece featuring the God of the Sky - Zeus, sets the tone for an exciting, action-
+      - list:
+        - link "Pacho":
+          - /url: /author/pacho/
+          - img "Pacho"
+      - link "Pacho":
+        - /url: /author/pacho/
+      - time: Dec 20, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - 'link "Wanted Dead or a Wild: Deep Dive (How to max win!)🤠"':
+        - /url: /wanted-dead-or-a-wild-deep-dive/
+        - 'img "Wanted Dead or a Wild: Deep Dive (How to max win!)🤠"'
+      - 'link "Games Wanted Dead or a Wild: Deep Dive (How to max win!)🤠 Wanted Dead or a Wild [https://rollbit.com/game/relax:WantedDeadoraWild] by Hacksaw Gaming, released 29th September 2021 was one of the biggest slot launches of last year! With it''s classic Wild Western theme. Wanted Dead or a Wild is well known for it''s high volatility"':
+        - /url: /wanted-dead-or-a-wild-deep-dive/
+        - generic: Games
+        - 'heading "Wanted Dead or a Wild: Deep Dive (How to max win!)🤠" [level=2]'
+        - paragraph: Wanted Dead or a Wild [https://rollbit.com/game/relax:WantedDeadoraWild] by Hacksaw Gaming, released 29th September 2021 was one of the biggest slot launches of last year! With it's classic Wild Western theme. Wanted Dead or a Wild is well known for it's high volatility
+      - list:
+        - link "Pacho":
+          - /url: /author/pacho/
+          - img "Pacho"
+      - link "Pacho":
+        - /url: /author/pacho/
+      - time: Dec 4, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - 'link "Sidebets: Bet on the outcome of Slot spins 🎰"':
+        - /url: /slot-sidebets/
+        - 'img "Sidebets: Bet on the outcome of Slot spins 🎰"'
+      - 'link "Sidebets: Bet on the outcome of Slot spins 🎰 Never before have you been able to place bets on the outcome of a slot spin... until now! In this blog post, we''ll break down the brand new feature that Rollbit has been working on. ‌‌What are sidebets? The newest feature that Rollbit has been working on, Sidebets"':
+        - /url: /slot-sidebets/
+        - 'heading "Sidebets: Bet on the outcome of Slot spins 🎰" [level=2]'
+        - paragraph: Never before have you been able to place bets on the outcome of a slot spin... until now! In this blog post, we'll break down the brand new feature that Rollbit has been working on. ‌‌What are sidebets? The newest feature that Rollbit has been working on, Sidebets
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: Nov 30, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - link "Introducing Rollbit Plinko 🌋":
+        - /url: /rollbit-plinko/
+        - img "Introducing Rollbit Plinko 🌋"
+      - link "Introducing Rollbit Plinko 🌋 \"Wen plinko?\" Now Plinko!! You asked, we answered! Rollbit's Plinko is now LIVE. What's better than a game with 1000x potential? A game with 10,000x potential! Rollbit's newest house game Plinko offers users the chance to win up to 10,000x":
+        - /url: /rollbit-plinko/
+        - heading "Introducing Rollbit Plinko 🌋" [level=2]
+        - paragraph: "\"Wen plinko?\" Now Plinko!! You asked, we answered! Rollbit's Plinko is now LIVE. What's better than a game with 1000x potential? A game with 10,000x potential! Rollbit's newest house game Plinko offers users the chance to win up to 10,000x"
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: Nov 22, 2022
+      - generic: •
+      - text: 4 min read
+    - article:
+      - link "Dream Drop Weekly Event":
+        - /url: /dreamdrop-weekly-event/
+        - img "Dream Drop Weekly Event"
+      - 'link "Dream Drop Weekly Event ‌‌This week, Rollbit''s Weekly Event will be across an entire mode of games: Dream Drop - Relax Gaming! Participants will be able to submit their wins on 8 different slots, and compete for prizes for getting the highest multiplier. ‌‌‌‌ Slots: This week, the 8 slots that will be valid"':
+        - /url: /dreamdrop-weekly-event/
+        - heading "Dream Drop Weekly Event" [level=2]
+        - paragraph: "‌‌This week, Rollbit's Weekly Event will be across an entire mode of games: Dream Drop - Relax Gaming! Participants will be able to submit their wins on 8 different slots, and compete for prizes for getting the highest multiplier. ‌‌‌‌ Slots: This week, the 8 slots that will be valid"
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: Nov 15, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - link "House Game Weekly Event 🐉":
+        - /url: /weekly-event-november-7/
+        - img "House Game Weekly Event 🐉"
+      - 'link "House Game Weekly Event 🐉 I am X-cited to announce that for this week''s Weekly Event, users will be able to decide between 2 of Rollbit''s House Games: X-Roulette and X-Crash. The Aim: The aim of this weekly competition will be to get as high of a multiplier"':
+        - /url: /weekly-event-november-7/
+        - heading "House Game Weekly Event 🐉" [level=2]
+        - paragraph: "I am X-cited to announce that for this week's Weekly Event, users will be able to decide between 2 of Rollbit's House Games: X-Roulette and X-Crash. The Aim: The aim of this weekly competition will be to get as high of a multiplier"
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: Nov 7, 2022
+      - generic: •
+      - text: 6 min read
+    - article:
+      - 'link "Money Train 3: Deep Dive (How to max win!) 🚂"':
+        - /url: /money-train-3-deep-dive/
+        - 'img "Money Train 3: Deep Dive (How to max win!) 🚂"'
+      - 'link "Games Money Train 3: Deep Dive (How to max win!) 🚂 Money Train 3 a new slot by Relax Gaming, released 22nd September 2022. The third slot in the series had been in development since December last year and finally made its way to players just a few weeks ago! With a brand new increased max win of up to 100,"':
+        - /url: /money-train-3-deep-dive/
+        - generic: Games
+        - 'heading "Money Train 3: Deep Dive (How to max win!) 🚂" [level=2]'
+        - paragraph: Money Train 3 a new slot by Relax Gaming, released 22nd September 2022. The third slot in the series had been in development since December last year and finally made its way to players just a few weeks ago! With a brand new increased max win of up to 100,
+      - list:
+        - link "Pacho":
+          - /url: /author/pacho/
+          - img "Pacho"
+      - link "Pacho":
+        - /url: /author/pacho/
+      - time: Oct 30, 2022
+      - generic: •
+      - text: 6 min read
+    - article:
+      - link "Halloween Weekly Event 🎃":
+        - /url: /halloween-event-2022/
+        - img "Halloween Weekly Event 🎃"
+      - link "Halloween Weekly Event 🎃 ‌‌This week, Rollbit's Weekly Event will be Halloween themed. Participants will be able to submit their wins on 4 different slots, and compete for prizes for getting the highest multiplier. ‌‌‌‌As it is a special event, there will be an increased prizepool, as well as an increased number":
+        - /url: /halloween-event-2022/
+        - heading "Halloween Weekly Event 🎃" [level=2]
+        - paragraph: ‌‌This week, Rollbit's Weekly Event will be Halloween themed. Participants will be able to submit their wins on 4 different slots, and compete for prizes for getting the highest multiplier. ‌‌‌‌As it is a special event, there will be an increased prizepool, as well as an increased number
+      - list:
+        - link "Michael":
+          - /url: /author/michael/
+          - img "Michael"
+      - link "Michael":
+        - /url: /author/michael/
+      - time: Oct 28, 2022
+      - generic: •
+      - text: 4 min read
+    - article:
+      - 'link "Sports Event of The Week: MLB World Series ⚾"':
+        - /url: /mlb-world-series-2022-astros-vs-phillies/
+        - 'img "Sports Event of The Week: MLB World Series ⚾"'
+      - 'link "Sports Event of The Week: MLB World Series ⚾ The National League champions, the Phillies and the American League title-winning Astros will meet in the World Series starting Friday, Oct 28th!"':
+        - /url: /mlb-world-series-2022-astros-vs-phillies/
+        - 'heading "Sports Event of The Week: MLB World Series ⚾" [level=2]'
+        - paragraph: The National League champions, the Phillies and the American League title-winning Astros will meet in the World Series starting Friday, Oct 28th!
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Oct 27, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - 'link "Sports Event of the Week: UFC 280 🥊"':
+        - /url: /sports-event-of-the-week-ufc-280/
+        - 'img "Sports Event of the Week: UFC 280 🥊"'
+      - 'link "Sports Event of the Week: UFC 280 🥊 Place your bets on UFC 280 for a chance to win an additional $250 on top of your winning bet!"':
+        - /url: /sports-event-of-the-week-ufc-280/
+        - 'heading "Sports Event of the Week: UFC 280 🥊" [level=2]'
+        - paragraph: Place your bets on UFC 280 for a chance to win an additional $250 on top of your winning bet!
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Oct 19, 2022
+      - generic: •
+      - text: 4 min read
+    - article:
+      - 'link "Sports Event of The Week: The Champions League⚽"':
+        - /url: /sports-event-of-the-week-champions-league/
+        - 'img "Sports Event of The Week: The Champions League⚽"'
+      - 'link "Sports Event of The Week: The Champions League⚽ This weeks Sports Event Of the Week is the Champions League and Europa League, check it out to win $250 on top of your winning combo bet!"':
+        - /url: /sports-event-of-the-week-champions-league/
+        - 'heading "Sports Event of The Week: The Champions League⚽" [level=2]'
+        - paragraph: This weeks Sports Event Of the Week is the Champions League and Europa League, check it out to win $250 on top of your winning combo bet!
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Oct 10, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - 'link "Event of the Week: Darts Grand Prix 🎯"':
+        - /url: /event-of-the-week-darts-grand-prix/
+        - 'img "Event of the Week: Darts Grand Prix 🎯"'
+      - 'link "Event of the Week: Darts Grand Prix 🎯 Event of the Week Challenge This week we have the finals of the Darts Grand Prix taking place in Leicester, England at the Morningside Arena. All bets placed on any match remaining in the event are valid! If you haven''t already familiarised yourself with our Discord Events [https:"':
+        - /url: /event-of-the-week-darts-grand-prix/
+        - 'heading "Event of the Week: Darts Grand Prix 🎯" [level=2]'
+        - paragraph: "Event of the Week Challenge This week we have the finals of the Darts Grand Prix taking place in Leicester, England at the Morningside Arena. All bets placed on any match remaining in the event are valid! If you haven't already familiarised yourself with our Discord Events [https:"
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Oct 6, 2022
+      - generic: •
+      - text: 3 min read
+    - article:
+      - 'link "Major League Baseball: Sports Event of the Week ⚾"':
+        - /url: /major-league-baseball-sports-event-of-the-week/
+        - 'img "Major League Baseball: Sports Event of the Week ⚾"'
+      - 'link "Major League Baseball: Sports Event of the Week ⚾ Enter this week''s Event of the Week on MLB for a chance to win up to $250 on top of your winning bet!"':
+        - /url: /major-league-baseball-sports-event-of-the-week/
+        - 'heading "Major League Baseball: Sports Event of the Week ⚾" [level=2]'
+        - paragraph: Enter this week's Event of the Week on MLB for a chance to win up to $250 on top of your winning bet!
+      - list:
+        - link "JPW":
+          - /url: /author/jpw/
+          - img "JPW"
+      - link "JPW":
+        - /url: /author/jpw/
+      - time: Sep 29, 2022
+      - generic: •
+      - text: 3 min read
+- contentinfo:
+  - link "Rollbit Blog":
+    - /url: https://blog.rollbit.com
+  - text: © 2026
+  - navigation
+  - link "Powered by Ghost":
+    - /url: https://ghost.org/
+- iframe:
+  - generic: Subscribe

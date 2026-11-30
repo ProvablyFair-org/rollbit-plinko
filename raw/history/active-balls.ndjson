@@ -1,0 +1,2 @@
+{"capture_row_i":3,"t_utc":"2026-11-27T13:28:58.183Z","t_ms":1795786138183,"t_done_ms":1795786138565,"method":"GET","url":"https://rollbit.com/private/games/plinko","status":200,"request_body":null,"response_text":"{\"balls\":[]}"}
+{"capture_row_i":6967,"t_utc":"2026-11-27T15:09:30.329Z","t_ms":1795792170329,"t_done_ms":1795792170682,"method":"GET","url":"https://rollbit.com/private/games/plinko","status":200,"request_body":null,"response_text":"{\"balls\":[]}"}

@@ -1,0 +1,449 @@
+- link "rollbit":
+  - /url: /
+  - img "rollbit"
+- generic: Login
+- button "Join Now"
+- button "search":
+  - img "search"
+- generic: Rollbit Coin RLB
+- generic: $0.0653831
+- generic: "-2.12%"
+- link "Buy / Sell":
+  - /url: /rlb/trade
+  - button "Buy / Sell"
+- link "Dashboard":
+  - /url: /rlb/buy-and-burn
+  - button "Dashboard"
+- link "Casino":
+  - /url: /casino
+  - text: Casino
+  - button:
+- link "Sports":
+  - /url: /sports
+  - text: Sports
+  - button:
+- link "Crypto Futures":
+  - /url: /trade
+  - text: Crypto Futures
+  - button:
+- generic: New On Rollbit
+- link "loudspeaker Promotions":
+  - /url: https://blog.rollbit.com/tag/promotions/
+  - img "loudspeaker"
+  - text: Promotions
+- generic: PVP
+- link "Battle Bonus Battles":
+  - /url: /battles
+  - img "Battle"
+  - text: Bonus Battles
+- link "Jackpot · $1.3 26":
+  - /url: /jackpot
+  - text: Jackpot · $1.3
+  - generic: "26"
+- link "Duel Arena":
+  - /url: /duel-arena
+  - img "Duel Arena"
+- generic: More
+- link "Crypto Portfolio":
+  - /url: /portfolio
+  - text: Crypto Portfolio
+- link "NFT":
+  - /url: /nft/lobby
+  - text: NFT
+  - button:
+- link "RLB Lottery · $721 65":
+  - /url: /rlb/lottery
+  - text: RLB Lottery · $721
+  - generic: "65"
+- link "$25K Daily Race 16:45:32":
+  - /url: /races
+  - generic: $25K Daily Race
+  - generic: 16:45:32
+- link "FaZe Sponsorship":
+  - /url: /sponsorships/faze-clan
+  - text: FaZe Sponsorship
+- button:
+- button "Buy Crypto"
+- text: You can now increase your rakeback by up to 10% through RLB on all casino games
+- link "Buy RLB":
+  - /url: /rlb/trade
+  - generic: Buy RLB
+- button "Settings" [active]:
+  - img "Settings"
+- img "Plinko"
+- generic: Bet Amount
+- button "Max"
+- text: $
+- textbox: "1"
+- generic: 1/2
+- generic: x2
+- generic: Degen Level
+- heading "Total Degen" [level=3]
+- slider
+- generic: Risk Level
+- img "EXTREME"
+- generic: Rows
+- heading "16" [level=3]
+- slider
+- generic: Balls
+- heading "1" [level=3]
+- slider
+- button "Drop 1 Ball"
+- generic: Game Settings
+- generic: Animations
+- generic: Sound
+- generic: Bet Animation
+- heading "Slow" [level=3]
+- slider
+- heading "Fast" [level=3]
+- button "cross":
+  - img "cross"
+- img "provably fair"
+- link "Verification Example":
+  - /url: /plinko/provably-fair
+- link "Nonces / Seed / PubKey":
+  - /url: /provably-fair
+- button:
+- generic: Challenges
+- generic: "Rewards Available: $635.10"
+- link "More From Rollbit":
+  - /url: /providers/rollbit
+- link "View All":
+  - /url: /providers/rollbit
+  - generic: View All
+- img "Mines"
+- img "X-Flip"
+- img "Rollbot Bonanza"
+- img "X-Roulette"
+- img "X-Crash"
+- img "Rollercoaster"
+- generic: Rollbit
+- generic: Sidebets
+- generic: Rollbit
+- img "NFT Lootboxes"
+- img "NFT Jackpot"
+- img "NFT Marketplace Box"
+- img "Duel Arena"
+- link "Providers":
+  - /url: /providers
+- link "View All":
+  - /url: /providers
+  - generic: View All
+- button "arrow":
+  - img "arrow"
+- button "arrow":
+  - img "arrow"
+- link "pragmatic 1247 Games":
+  - /url: /providers/pragmatic
+  - img "pragmatic"
+  - generic: 1247 Games
+- link "evolution 713 Games":
+  - /url: /providers/evolution
+  - img "evolution"
+  - generic: 713 Games
+- link "rollbit 12 Games":
+  - /url: /providers/rollbit
+  - img "rollbit"
+  - generic: 12 Games
+- link "nolimit 142 Games":
+  - /url: /providers/nolimit
+  - img "nolimit"
+  - generic: 142 Games
+- link "playngo 1 Game":
+  - /url: /providers/playngo
+  - img "playngo"
+  - generic: 1 Game
+- link "hacksaw 211 Games":
+  - /url: /providers/hacksaw
+  - img "hacksaw"
+  - generic: 211 Games
+- link "relax 119 Games":
+  - /url: /providers/relax
+  - img "relax"
+  - generic: 119 Games
+- link "redtiger 350 Games":
+  - /url: /providers/redtiger
+  - img "redtiger"
+  - generic: 350 Games
+- link "playtech 340 Games":
+  - /url: /providers/playtech
+  - img "playtech"
+  - generic: 340 Games
+- text: Bets
+- generic: All Bets
+- generic: High Rollers
+- generic: Lucky Bets
+- generic: Trades
+- table:
+  - rowgroup:
+    - row "Game Player/Clan Time Wager Multiplier Payout":
+      - columnheader "Game":
+        - generic: Game
+      - columnheader "Player/Clan":
+        - generic: Player/Clan
+      - columnheader "Time":
+        - generic: Time
+      - columnheader "Wager":
+        - generic: Wager
+      - columnheader "Multiplier":
+        - generic: Multiplier
+      - columnheader "Payout":
+        - generic: Payout
+  - rowgroup:
+    - row "Bigger Barn House Bonanza Bigger Barn House Bonanza Diamond 2 Hidden 2s $20.00 0.05x $1.00":
+      - cell "Bigger Barn House Bonanza Bigger Barn House Bonanza":
+        - link "Bigger Barn House Bonanza":
+          - /url: /game/pragmaticexternal:BiggerBarnHouseBonanza
+          - img "Bigger Barn House Bonanza"
+        - link "Bigger Barn House Bonanza":
+          - /url: /game/pragmaticexternal:BiggerBarnHouseBonanza
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "2s":
+        - generic: 2s
+      - cell "$20.00":
+        - generic: $20.00
+      - cell "0.05x":
+        - generic: 0.05x
+      - cell "$1.00":
+        - generic: $1.00
+    - row "Juicy Fruits Juicy Fruits Diamond 2 Hidden 4s $24.00 0.00x $0.00":
+      - cell "Juicy Fruits Juicy Fruits":
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+          - img "Juicy Fruits"
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "4s":
+        - generic: 4s
+      - cell "$24.00":
+        - generic: $24.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Bigger Barn House Bonanza Bigger Barn House Bonanza Diamond 2 Hidden 5s $20.00 0.00x $0.00":
+      - cell "Bigger Barn House Bonanza Bigger Barn House Bonanza":
+        - link "Bigger Barn House Bonanza":
+          - /url: /game/pragmaticexternal:BiggerBarnHouseBonanza
+          - img "Bigger Barn House Bonanza"
+        - link "Bigger Barn House Bonanza":
+          - /url: /game/pragmaticexternal:BiggerBarnHouseBonanza
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "5s":
+        - generic: 5s
+      - cell "$20.00":
+        - generic: $20.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Juicy Fruits Juicy Fruits Diamond 2 Hidden 5s $24.00 0.00x $0.00":
+      - cell "Juicy Fruits Juicy Fruits":
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+          - img "Juicy Fruits"
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "5s":
+        - generic: 5s
+      - cell "$24.00":
+        - generic: $24.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Madame Destiny Megaways Madame Destiny Megaways Platinum 2 jrlund1006 7s $5.00 0.00x $0.00":
+      - cell "Madame Destiny Megaways Madame Destiny Megaways":
+        - link "Madame Destiny Megaways":
+          - /url: /game/pragmaticexternal:MadameDestinyMegaways1
+          - img "Madame Destiny Megaways"
+        - link "Madame Destiny Megaways":
+          - /url: /game/pragmaticexternal:MadameDestinyMegaways1
+      - cell "Platinum 2 jrlund1006":
+        - img "Platinum 2"
+        - generic: jrlund1006
+      - cell "7s":
+        - generic: 7s
+      - cell "$5.00":
+        - generic: $5.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Juicy Fruits Juicy Fruits Diamond 2 Hidden 8s $20.00 0.00x $0.00":
+      - cell "Juicy Fruits Juicy Fruits":
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+          - img "Juicy Fruits"
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "8s":
+        - generic: 8s
+      - cell "$20.00":
+        - generic: $20.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Juicy Fruits Juicy Fruits Diamond 2 Hidden 9s $20.00 0.68x $13.60":
+      - cell "Juicy Fruits Juicy Fruits":
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+          - img "Juicy Fruits"
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "9s":
+        - generic: 9s
+      - cell "$20.00":
+        - generic: $20.00
+      - cell "0.68x":
+        - generic: 0.68x
+      - cell "$13.60":
+        - generic: $13.60
+    - row "X-Crash X-Crash Platinum 2 chel4ik 14s $31.00 0.00x $0.00":
+      - cell "X-Crash X-Crash":
+        - link "X-Crash":
+          - /url: /x-crash
+          - img "X-Crash"
+        - link "X-Crash":
+          - /url: /x-crash
+      - cell "Platinum 2 chel4ik":
+        - img "Platinum 2"
+        - generic: chel4ik
+      - cell "14s":
+        - generic: 14s
+      - cell "$31.00":
+        - generic: $31.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Juicy Fruits Juicy Fruits Diamond 2 Hidden 10s $20.00 0.00x $0.00":
+      - cell "Juicy Fruits Juicy Fruits":
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+          - img "Juicy Fruits"
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "10s":
+        - generic: 10s
+      - cell "$20.00":
+        - generic: $20.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Seamen Seamen Diamond 2 RH. 11s $16.00 0.00x $0.00":
+      - cell "Seamen Seamen":
+        - link "Seamen":
+          - /url: /game/nolimit:Seamen
+          - img "Seamen"
+        - link "Seamen":
+          - /url: /game/nolimit:Seamen
+      - cell "Diamond 2 RH.":
+        - img "Diamond 2"
+        - generic: RH.
+      - cell "11s":
+        - generic: 11s
+      - cell "$16.00":
+        - generic: $16.00
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+    - row "Juicy Fruits Juicy Fruits Diamond 2 Hidden 12s $20.00 0.40x $8.00":
+      - cell "Juicy Fruits Juicy Fruits":
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+          - img "Juicy Fruits"
+        - link "Juicy Fruits":
+          - /url: /game/pragmaticexternal:JuicyFruits
+      - cell "Diamond 2 Hidden":
+        - img "Diamond 2"
+        - generic: Hidden
+      - cell "12s":
+        - generic: 12s
+      - cell "$20.00":
+        - generic: $20.00
+      - cell "0.40x":
+        - generic: 0.40x
+      - cell "$8.00":
+        - generic: $8.00
+    - row "Big Bass Bonanza 1000 Big Bass Bonanza 1000 Platinum 4 Keyz. 13s $4.50 0.00x $0.00":
+      - cell "Big Bass Bonanza 1000 Big Bass Bonanza 1000":
+        - link "Big Bass Bonanza 1000":
+          - /url: /game/pragmaticexternal:BigBassBonanza1000
+          - img "Big Bass Bonanza 1000"
+        - link "Big Bass Bonanza 1000":
+          - /url: /game/pragmaticexternal:BigBassBonanza1000
+      - cell "Platinum 4 Keyz.":
+        - img "Platinum 4"
+        - generic: Keyz.
+      - cell "13s":
+        - generic: 13s
+      - cell "$4.50":
+        - generic: $4.50
+      - cell "0.00x":
+        - generic: 0.00x
+      - cell "$0.00":
+        - generic: $0.00
+- contentinfo:
+  - generic: Rollbit.com is operated by Acacia Tech Ltd, with its address at Unit 207, Heritage Plaza II, Main Street, Charlestown, Nevis.
+  - generic: Rollbit.com operates under license number ALSI-042308006-FII, issued by the Offshore Finance Authority of the State of Anjouan under the Computer Gaming Licensing Act 007 of 2005, with regulatory supervision managed by Anjouan Licensing Services Inc.
+  - generic: Please note that Crypto trading is not considered gambling and therefore not covered by our Gaming license. Rollbit offer these services independently.
+  - generic: Copyright © 2026 rollbit.com. All rights reserved.
+  - iframe:
+    - link:
+      - /url: https://verification.anjouangamingboard.org/validate?domain=rollbit.com&seal_id=b14a72dae9d16e6c608dd867994fb00446b9519227b92e6db503d552ad57ddda4ac3eef9ced9b58c9f56976447da6579&stamp=a74351a7b0cd235260b5433acb9bdf7a
+  - generic: 18+
+  - generic: Platform
+  - link "Support":
+    - /url: /support
+  - link "FAQ":
+    - /url: /faq
+  - link "Partnership Program":
+    - /url: /partnership-program
+  - link "Blog":
+    - /url: https://blog.rollbit.com/
+  - link "Help Center":
+    - /url: https://help.rollbit.com/
+  - generic: About us
+  - link "AML Policy":
+    - /url: /aml
+  - link "Sports Policy":
+    - /url: /sports-policy
+  - link "Responsible Gaming":
+    - /url: /responsible-gaming
+  - link "Privacy Policy":
+    - /url: /privacy
+  - link "Terms and Conditions":
+    - /url: /terms-and-conditions
+  - generic: Community
+  - link "Facebook":
+    - /url: https://facebook.com/Rollbit
+  - link "𝕏":
+    - /url: https://x.com/rollbit
+  - link "Instagram":
+    - /url: https://instagram.com/rollbit
+  - link "Discord":
+    - /url: https://discord.gg/Mwx3zqH
+- region "chat": removed for publication (other players' usernames and messages)
